@@ -1,0 +1,525 @@
+{
+  "date": "2026-11-30",
+  "date_display": "2026年11月30日 · 星期一",
+  "updated": "2026-11-30T10:49:00.968704+07:00",
+  "updated_display": "10:49",
+  "sections": {
+    "international": [
+      {
+        "id": "8a4c94fa0a9e",
+        "title": "Kim Jong Un to visit China, says state media",
+        "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+        "source": "BBC News",
+        "published": "2026-11-30T03:37:32+00:00",
+        "published_display": "11月30日 10:37",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+        "category": "international",
+        "priority": 5
+      },
+      {
+        "id": "ad1cd59ce689",
+        "title": "Right-wing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
+        "summary": "French presidential frontrunner among the loudest voices proclaiming the triumph of the People’s party and Vox as sign of the right’s rise across the EU Spain’s rightwing parties win majority, ending Sánchez era Rightwing leaders across Europe have leapt on the victory of the People’s party (PP) and Vox in Spain’s general election as a signal of a “patriotic wave” set to sweep across the continent, as they look…",
+        "source": "The Guardian",
+        "published": "2026-11-30T03:17:40+00:00",
+        "published_display": "11月30日 10:17",
+        "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "b54c0d40e79f",
+        "title": "Snowy Hydro warned government of ‘significant pressure’ on cost six months before blowout disclosed, inquiry told",
+        "summary": "Submission to Snowy Hydro 2.0 inquiry says finance department officials knew of renewables project’s cost issues in March 2025 Get our daily political email , free app or daily news podcast Snowy Hydro warned the federal government of “significant pressure” on the already blown-out cost of its expansion in March 2025, six months before it was publicly revealed the price had grown to as much as $25bn. Cost…",
+        "source": "The Guardian",
+        "published": "2026-11-30T02:26:21+00:00",
+        "published_display": "11月30日 09:26",
+        "url": "https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "385776207d69",
+        "title": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
+        "summary": "Liberal leader becomes state’s first popularly elected female premier, with the Nationals’ Danny O’Brien sworn in as deputy Live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast Jess Wilson has been officially sworn in as Victoria’s 51st premier at a ceremony at Government House. The swearing-in ceremony, conducted by the governor, Margaret Gardner, on Monday…",
+        "source": "The Guardian",
+        "published": "2026-11-30T02:06:10+00:00",
+        "published_display": "11月30日 09:06",
+        "url": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "5e9aea3a7ed3",
+        "title": "Israel to seek death penalty for Palestinian in first case under new law",
+        "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+        "source": "Al Jazeera",
+        "published": "2026-11-30T02:04:11+00:00",
+        "published_display": "11月30日 09:04",
+        "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "35b152408141",
+        "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
+        "summary": "EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative region Shortly after the Macau police took him from his home last summer, Au Kam San called his daughter to remind her to take her mother to a hospital appointment that week. “I think I’m going to be here a while,” he told her. No one in the family, least of all Au, foresaw how…",
+        "source": "The Guardian",
+        "published": "2026-11-30T01:47:56+00:00",
+        "published_display": "11月30日 08:47",
+        "url": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "eb764128f6ef",
+        "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+        "summary": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
+        "source": "Al Jazeera",
+        "published": "2026-11-30T00:47:55+00:00",
+        "published_display": "11月30日 07:47",
+        "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "82c1632104ab",
+        "title": "Pauline Hanson names Liberal party defector Colleen Harkin as new One Nation Victoria leader",
+        "summary": "Former Liberal party executive becomes One Nation’s state leader after Warren Pickering failed to win seat of Pakenham at Saturday’s election Live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast Former Liberal party executive Colleen Harkin has been announced as the leader of One Nation Victoria. Harkin, who was a member of the Victorian Liberals for two decades,…",
+        "source": "The Guardian",
+        "published": "2026-11-30T00:34:39+00:00",
+        "published_display": "11月30日 07:34",
+        "url": "https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "654e6628b814",
+        "title": "Why Argentina’s Congress passed gambling restrictions after years of delay",
+        "summary": "Political insiders say a recent visit from Pope Leo XIV helped propel a long-stagnant bill to unanimous Senate approval.",
+        "source": "Al Jazeera",
+        "published": "2026-11-30T00:29:00+00:00",
+        "published_display": "11月30日 07:29",
+        "url": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "86257f911cba",
+        "title": "Beau Lamarre-Condon’s mother visited son in jail more than 80 times and spoke with him ‘in code’, court hears",
+        "summary": "Coleen Lamarre appears in Sydney court accused of perverting the course of justice days after son convicted of murdering Jesse Baird and Luke Davies Get our breaking news email , free app or daily news podcast Beau Lamarre-Condon’s mother visited him in jail more than 80 times, speaking with him “in code” as they allegedly planned to get a witness in his double murder trial to change their evidence. Former police…",
+        "source": "The Guardian",
+        "published": "2026-11-30T00:27:21+00:00",
+        "published_display": "11月30日 07:27",
+        "url": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
+        "category": "international",
+        "priority": 4
+      }
+    ],
+    "finance": [
+      {
+        "id": "2cfb867a0453",
+        "title": "Japan’s Two-Year Bond Sale Demand Weaker Than 12-Month Average",
+        "summary": "Japan’s two-year government bond auction on Thursday saw weaker demand than the 12-month average as investors remained wary of further yield increases amid heightened market volatility.",
+        "source": "Bloomberg",
+        "published": "2026-11-30T03:39:12+00:00",
+        "published_display": "11月30日 10:39",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-30/japan-s-two-year-bond-sale-demand-weaker-than-12-month-average",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "8a373fbfe2ff",
+        "title": "Sumitomo Mitsui DS’s Kunibe Looks to Add French Bonds After Exit",
+        "summary": "Sumitomo Mitsui DS Asset Management’s Shinji Kunibe is looking to add French government bonds through the year-end, reversing a move to exit the debt earlier as he turns more constructive on the market.",
+        "source": "Bloomberg",
+        "published": "2026-11-30T03:21:06+00:00",
+        "published_display": "11月30日 10:21",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-30/sumitomo-mitsui-ds-s-kunibe-looks-to-add-french-bonds-after-exit",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "298802b82e6b",
+        "title": "Blackstone Said to Near ShyaHsin Sale to CPE at $1 Billion Value",
+        "summary": "Asian private equity firm CPE is nearing a deal to buy Blackstone Inc.-backed ShyaHsin Packaging, according to people familiar with the situation.",
+        "source": "Bloomberg",
+        "published": "2026-11-30T03:10:12+00:00",
+        "published_display": "11月30日 10:10",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-30/blackstone-said-to-near-shyahsin-sale-to-cpe-at-1-billion-value",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "47b2ccb0b19d",
+        "title": "Nifty Bulls Hedge Bets as India Rate Hike, AI Trade Revival Risks Loom",
+        "summary": "The Nifty and India’s volatility index have been rising together more closely than at any time since December 2023.",
+        "source": "Bloomberg",
+        "published": "2026-11-30T02:36:35+00:00",
+        "published_display": "11月30日 09:36",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-11-30/nifty-bulls-hedge-bets-as-india-rate-hike-ai-trade-revival-risks-loom",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "ed455a484029",
+        "title": "India’s Little-Known Funds Score Big With Old Economy Stock Bets",
+        "summary": "Smaller mutual funds are beating their bigger rivals in India this year, with managers finding winners beyond the country’s largest companies.",
+        "source": "Bloomberg",
+        "published": "2026-11-30T01:45:20+00:00",
+        "published_display": "11月30日 08:45",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-30/small-mutual-funds-outshine-in-india-with-winning-niche-bets",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "ded2a86a1574",
+        "title": "China’s Factory Activity Extends Decline as Slowdown Spreads",
+        "summary": "China’s factory activity contracted for the second straight month, a sign that a broader slowdown in the economy is becoming entrenched.",
+        "source": "Bloomberg",
+        "published": "2026-11-30T01:34:38+00:00",
+        "published_display": "11月30日 08:34",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-s-factory-activity-extends-decline-as-economic-woes-mount",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "b41b1e59cd22",
+        "title": "Apollo Tubes Calls Board Meeting After Pushback on Tata Deal",
+        "summary": "India’s APL Apollo Tubes Ltd. has called a board meeting to consider its next moves after a plan to sell control of the company to Tata Steel Ltd. triggered fierce pushback from minority investors.",
+        "source": "Bloomberg",
+        "published": "2026-11-30T01:23:22+00:00",
+        "published_display": "11月30日 08:23",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-30/apollo-tubes-calls-board-meeting-after-pushback-on-tata-deal",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "e66f03e853ef",
+        "title": "India Growth Seen Near 8% Again With More Rate Hikes Ahead",
+        "summary": "India’s economy is set to deliver another quarter of near-8% growth, extending a run of strong expansion that faces a test from rising interest rates and persistent inflation.",
+        "source": "Bloomberg",
+        "published": "2026-11-30T01:00:00+00:00",
+        "published_display": "11月30日 08:00",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-30/india-growth-seen-near-8-again-with-more-rate-hikes-ahead",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "dd692f39ebdd",
+        "title": "South Korean Stocks Climb as Market Rescue Fund to Expand Size",
+        "summary": "South Korean stocks advanced as authorities and financial firms agreed to expand the $8 billion market stabilization fund to better respond to heightened volatility.",
+        "source": "Bloomberg",
+        "published": "2026-11-30T00:09:43+00:00",
+        "published_display": "11月30日 07:09",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-30/south-korean-stocks-climb-on-potential-doubling-of-rescue-fund",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "85d050654355",
+        "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+        "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+        "source": "BBC Business",
+        "published": "2026-11-30T00:02:13+00:00",
+        "published_display": "11月30日 07:02",
+        "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+        "category": "finance",
+        "priority": 5
+      }
+    ],
+    "technology": [
+      {
+        "id": "1b1f1914ab9f",
+        "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+        "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+        "source": "TechCrunch",
+        "published": "2026-11-30T00:00:00+00:00",
+        "published_display": "11月30日 07:00",
+        "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "60e7dd75a350",
+        "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+        "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+        "source": "TechCrunch",
+        "published": "2026-11-29T21:54:57+00:00",
+        "published_display": "11月30日 04:54",
+        "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "4193f290e672",
+        "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+        "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+        "source": "TechCrunch",
+        "published": "2026-11-29T21:29:31+00:00",
+        "published_display": "11月30日 04:29",
+        "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "8617621803e4",
+        "title": "Is the newsletter business slowing down?",
+        "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+        "source": "TechCrunch",
+        "published": "2026-11-29T20:20:12+00:00",
+        "published_display": "11月30日 03:20",
+        "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "f4dfa73268ce",
+        "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+        "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+        "source": "TechCrunch",
+        "published": "2026-11-29T19:46:59+00:00",
+        "published_display": "11月30日 02:46",
+        "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "b0734ff1ebbf",
+        "title": "Trump-backed crypto token takes another dive",
+        "summary": "The WLFI token has fallen more than 90% from its all-time high.",
+        "source": "TechCrunch",
+        "published": "2026-11-29T18:38:49+00:00",
+        "published_display": "11月30日 01:38",
+        "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "eab4a7512fb4",
+        "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+        "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+        "source": "Ars Technica",
+        "published": "2026-11-29T18:23:27+00:00",
+        "published_display": "11月30日 01:23",
+        "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "6bbe5268dac6",
+        "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+        "summary": "At over $300, the QuietOn are a pricey purchase.",
+        "source": "TechCrunch",
+        "published": "2026-11-29T18:00:00+00:00",
+        "published_display": "11月30日 01:00",
+        "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "8244abb8d747",
+        "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+        "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+        "source": "TechCrunch",
+        "published": "2026-11-29T17:35:00+00:00",
+        "published_display": "11月30日 00:35",
+        "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "943727133fe6",
+        "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+        "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+        "source": "TechCrunch",
+        "published": "2026-11-29T17:06:00+00:00",
+        "published_display": "11月30日 00:06",
+        "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf",
+        "category": "technology",
+        "priority": 3
+      }
+    ],
+    "domestic": [
+      {
+        "id": "5951a9adf944",
+        "title": "大家人寿发布服务品牌“大家有福”",
+        "summary": "11月28日，大家人寿增值服务品牌“大家有福”发布会在北京大家未来中心举行，全国19个中心城市同步召开发布大会。",
+        "source": "中国新闻网·财经",
+        "published": "2026-11-30T03:42:57+00:00",
+        "published_display": "11月30日 10:42",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739988.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "6dbcd63cb0b6",
+        "title": "第四届“嘉庚论坛”在上海举行",
+        "summary": "2026年11月26日，第四届“嘉庚论坛”在上海交通大学召开举行。中国科学院副院长、党组成员，陈嘉庚科学奖基金会副理事长汪克强，中国科学院院士、上海交通大学校长丁奎岭，中国银行党委委员、副行长黄学玲，上海市教育委员会副主任张娣芳，上海市闵行区委常委、常务副区长华英姿出席开幕式并致辞。中国科学院学部工作局局长王雪松主持开幕式。",
+        "source": "中国新闻网·财经",
+        "published": "2026-11-30T03:41:55+00:00",
+        "published_display": "11月30日 10:41",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739987.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "176fdd4b852f",
+        "title": "金融滴灌算力 “中国芯”：宁波银行贴息贷款护航国产芯片企业攻坚创新",
+        "summary": "在深圳这片科创热土上，众多深耕硬科技赛道的企业，正以自主研发与持续创新，成为新质生产力版图中不可或缺的力量。BY科技股份有限公司(以下简称“BY科技”)便是国产算力芯片硬科技企业中的代表。该企业产品广泛应用于 AI智算、云计算等前沿领域，下游服务腾讯、中国移动等头部云厂商与运营商，研发投入强度高，流片、物料、人力等刚性支出规模可观。尽管历经多轮股权融资，企业仍需资金用于研发与经营周转，以求在激烈的技术竞赛中保持领先身位。",
+        "source": "中国新闻网·财经",
+        "published": "2026-11-30T03:41:27+00:00",
+        "published_display": "11月30日 10:41",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739986.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "ad6d3017065a",
+        "title": "各界人士在沪共探AI赋能新材料 助力产业链自主可控",
+        "summary": "中新网上海11月30日电 (记者 许婧)新材料是培育新质生产力、保障我国产业链供应链安全稳定的战略性基础性产业。由中国国际经济技术合作促进会主办的“智启新程·创领国兴”新质生产力·AI+新材料智能创新发展大会29日在上海召开，科研院所、行业协会、产业链企业、投资机构代表等齐聚现场，共探人工智能赋能新材料、培育新质生产力的实践路径。",
+        "source": "中国新闻网·财经",
+        "published": "2026-11-30T03:40:43+00:00",
+        "published_display": "11月30日 10:40",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739979.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "8f2e544b3a42",
+        "title": "孙志洋任武汉市委书记，此前任广州市长（附简历）",
+        "summary": "据湖北日报消息，近日，中央批准：孙志洋同志任湖北省委委员、常委和武汉市委书记。盛阅春同志武汉市委换届时超过提名年龄界限，不再担任武汉市委书记职务。",
+        "source": "中国新闻网·国内",
+        "published": "2026-11-30T03:31:47+00:00",
+        "published_display": "11月30日 10:31",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739983.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "8ae00eaaed39",
+        "title": "工信部：10月户均流量25.28GB创新高",
+        "summary": "中新网11月30日电 据“工信微报”微信公众号消息，工业和信息化部30日发布2026年前10个月通信业经济运行情况。前10个月，通信业运行基本平稳。电信业务总量稳步增长，移动互联网接入流量延续较快增势，5G、千兆、物联网等新型基础设施建设持续推进。",
+        "source": "中国新闻网·财经",
+        "published": "2026-11-30T03:27:10+00:00",
+        "published_display": "11月30日 10:27",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739971.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "3ea12eb5513a",
+        "title": "第二届新时代党的基层组织建设研讨会在京举办",
+        "summary": "中新网北京11月30日电 中国人民大学近日在北京举办第二届新时代党的基层组织建设研讨会。会议以“学习贯彻党的二十届五中全会精神，创新推进新形势下基层党组织建设”为主题，来自高校、党校系统的专家学者和各领域党组织代表、校内外师生代表七十余人参会。",
+        "source": "中国新闻网·国内",
+        "published": "2026-11-30T03:20:06+00:00",
+        "published_display": "11月30日 10:20",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739968.shtml",
+        "category": "domestic",
+        "priority": 5
+      }
+    ],
+    "other": [
+      {
+        "id": "ea462ba60c15",
+        "title": "Flights delayed across US on one of busiest travel days of the year",
+        "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
+        "source": "BBC Science",
+        "published": "2026-11-30T01:28:40+00:00",
+        "published_display": "11月30日 08:28",
+        "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "ccabe31084ea",
+        "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+        "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
+        "source": "BBC Science",
+        "published": "2026-11-30T00:20:52+00:00",
+        "published_display": "11月30日 07:20",
+        "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "d0ddaf9a0331",
+        "title": "The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial",
+        "summary": "New research shows dolphins benefit from friendship just as humans do. We should welcome the realisation that we’re not so special No less an authority than the World Health Organization recommends friendship for global wellness , drawing on research showing that across human societies, close social connections appear to help people live longer, healthier lives. But humans are not alone in needing companionship.",
+        "source": "The Guardian Science",
+        "published": "2026-11-29T17:25:14+00:00",
+        "published_display": "11月30日 00:25",
+        "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live",
+        "category": "other",
+        "priority": 3
+      },
+      {
+        "id": "b39753607e9e",
+        "title": "Flood risk and travel warning as heavy rain to hit Scotland",
+        "summary": "The Met Office has issued a warning stretching from the southern coast to the Highlands which comes into force overnight.",
+        "source": "BBC Science",
+        "published": "2026-11-29T15:53:06+00:00",
+        "published_display": "11月29日 22:53",
+        "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "1c0159608646",
+        "title": "The stone that helped Darwin study earthworms",
+        "summary": "A stone is hidden at Leith Hill that helped Charles Darwin prove a theory about earthworms.",
+        "source": "BBC Science",
+        "published": "2026-11-29T11:31:19+00:00",
+        "published_display": "11月29日 18:31",
+        "url": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      }
+    ],
+    "curiosity": [
+      {
+        "id": "4ff6b5b0a2e1",
+        "title": "New images reveal stadium-size crater on asteroid flattened by NASA's DART mission",
+        "summary": "A false-color image of Dimorphos and Didymos showing surface roughness. Blue and purple areas are smoothest, while green and yellow areas are roughest. (Image credit: ESA) In September 2022, humanity's first-ever asteroid deflection test ended with a bang as a NASA spacecraft slammed into a rock the size of a skyscraper.",
+        "source": "Live Science",
+        "published": "2026-11-29T11:00:00+00:00",
+        "published_display": "11月29日 18:00",
+        "url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "e87a9434fa18",
+        "title": "Why does holding a magnet near a candle make the flame move?",
+        "summary": "Hold a strong magnet close to a candle flame, and the flame moves ‪—‬ bending, deflecting and splitting. But the magnet isn't touching anything, so how can it move the flame? Experts told Live Science that the driving force comes from the oxygen in the air, and that a related effect has big implications for stopping fires in space.",
+        "source": "Live Science",
+        "published": "2026-11-29T10:00:00+00:00",
+        "published_display": "11月29日 17:00",
+        "url": "https://www.livescience.com/physics-mathematics/why-does-holding-a-magnet-near-a-candle-make-the-flame-move",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "4a109ee6a0e1",
+        "title": "James Webb telescope discovers mysterious red object just 450 million years after the Big Bang — and it could be a baby black hole",
+        "summary": "Astronomers using the James Webb Space Telescope (JWST) have spotted a tiny, extremely red object that existed just 450 million years after the Big Bang . The object, called CW-LRD-z10, may be a \"little red dot\" — a mysterious class of objects that many researchers think are black holes growing inside dense cocoons of gas. If confirmed, the newfound object would be the earliest known example, potentially offering…",
+        "source": "Live Science",
+        "published": "2026-11-27T11:00:00+00:00",
+        "published_display": "11月27日 18:00",
+        "url": "https://www.livescience.com/space/astronomy/james-webb-telescope-discovers-earliest-little-red-dot-candidate-yet-just-450-million-years-after-the-big-bang",
+        "category": "curiosity",
+        "priority": 4
+      }
+    ]
+  },
+  "history": [
+    "2026-11-30",
+    "2026-11-29",
+    "2026-11-28",
+    "2026-11-27",
+    "2026-11-26",
+    "2026-11-25",
+    "2026-11-24"
+  ],
+  "source_failures": []
+}
