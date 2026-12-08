@@ -1,0 +1,580 @@
+{
+  "date": "2026-12-08",
+  "date_display": "2026年12月08日 · 星期二",
+  "updated": "2026-12-08T14:55:45.132514+07:00",
+  "updated_display": "14:55",
+  "sections": {
+    "international": [
+      {
+        "id": "b18f5af80b22",
+        "title": "Visits to BoM website halved since contentious redesign that cost $96.5m",
+        "summary": "Drop reflects more people shifting to app and changes to how information is accessed online, including AI overviews, Bureau of Meteorology chief says Visits to the Bureau of Meteorology’s website have halved since a contentious $96.5m redesign last year, as users shifted to the app for weather forecasts and warnings. The BoM website received about 359m clicks in the year since the re-launch in October 2025 ,…",
+        "source": "The Guardian",
+        "published": "2026-12-08T07:44:51+00:00",
+        "published_display": "12月08日 14:44",
+        "url": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "34bc6ec62589",
+        "title": "What Modi’s divisive new electoral map means for India’s weakened democracy",
+        "summary": "A contentious bill to radically supersize parliament and redraw constituencies could have far-reaching consequences. Plus, a stolen Taj Mahal panel goes to auction In his 12 years in power, prime minister Narendra Modi has sought to recast India’s secular republic into a Hindu nationalist state. Now, through a divisive bill that will expand parliament and redraw electoral constituencies, he will alter the…",
+        "source": "The Guardian",
+        "published": "2026-12-08T07:30:53+00:00",
+        "published_display": "12月08日 14:30",
+        "url": "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "eabd702523f5",
+        "title": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
+        "summary": "Gadi Eisenkot's move towards forming a government has raised more questions than answers about Israel's future.",
+        "source": "Al Jazeera",
+        "published": "2026-12-08T07:28:35+00:00",
+        "published_display": "12月08日 14:28",
+        "url": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "2cf64ad7ac70",
+        "title": "More than 50 people a day caught ignoring red X signs on England’s smart motorways last year",
+        "summary": "RAC says too many drivers are still putting lives at risk, despite threat of £100 fine and three penalty points More than 50 people a day were caught by cameras ignoring the red X signs on England’s smart motorways last year, according to police data. The RAC motoring organisation said the figures showed too many drivers were still putting lives at risk, 20 years after the first smart motorway was introduced.",
+        "source": "The Guardian",
+        "published": "2026-12-08T07:00:53+00:00",
+        "published_display": "12月08日 14:00",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/08/people-caught-ignoring-red-x-signs-england-smart-motorways-fine-rac",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "d31610b6bb1d",
+        "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+        "summary": "The planned National Police Service will oversee counter-terrorism policing and the use of AI to identify suspects A planned national police body with sweeping powers over counter-terrorism and policing algorithms may be shielded from freedom of information (FoI) laws, civil liberties groups have warned. The government has promised the biggest police overhaul in more than six decades , with a National Police…",
+        "source": "The Guardian",
+        "published": "2026-12-08T07:00:53+00:00",
+        "published_display": "12月08日 14:00",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "ea827ddca307",
+        "title": "Woolworths apologises to customers as online shopping shut down after second cyber-attack",
+        "summary": "Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services, with customers unable to access either the app or website, after the second cyber-attack on the company within days. Users trying to access the company’s website…",
+        "source": "The Guardian",
+        "published": "2026-12-08T06:53:47+00:00",
+        "published_display": "12月08日 13:53",
+        "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "fc62cb2742f4",
+        "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+        "summary": "The lawsuit against SpaceXSI seeks billions of dollars in damages and claims AI chatbot Grok ‘recites Times content verbatim’ The New York Times has sued SpaceXSI in San Francisco federal court, alleging Elon Musk’s ⁠company misused millions ⁠of the ​news organisation’s articles without permission to train its AI-powered chatbot Grok. The lawsuit on Monday requests billions of dollars in damages, claiming…",
+        "source": "The Guardian",
+        "published": "2026-12-08T06:53:47+00:00",
+        "published_display": "12月08日 13:53",
+        "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "e3a51da1110e",
+        "title": "Retail giant Woolworths websites down after new suspected cyberattack",
+        "summary": "It comes days after the Australian firm said a database with the information of 14m customers was breached.",
+        "source": "BBC News",
+        "published": "2026-12-08T06:52:29+00:00",
+        "published_display": "12月08日 13:52",
+        "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+        "category": "international",
+        "priority": 5
+      },
+      {
+        "id": "47ff4a5877b0",
+        "title": "A presidential serenade in a sports arena: Trump appears at a Kennedy Center Honors like no other",
+        "summary": "Paul Anka, David Foster, Andy Garcia, David Mamet and Barbara Mandrell receive their congratulations while the Kennedy Center itself lies empty and fenced off On his first tour of the John F Kennedy Center for the Performing Arts in Washington last year, Donald Trump promised “we’re going to make a lot of changes” and “we’re going to make it great, just like we’re going to make the country great”. The US…",
+        "source": "The Guardian",
+        "published": "2026-12-08T06:51:54+00:00",
+        "published_display": "12月08日 13:51",
+        "url": "https://www.theguardian.com/culture/2026/dec/08/a-presidential-serenade-in-a-sports-arena-trump-appears-at-a-kennedy-center-honors-like-no-other",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "11fd761510c8",
+        "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
+        "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email , free app or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, with governor Michele Bullock warning rates would have to stay high and 2027 would be “a difficult year for many Australians”. “Today’s decision does not mean our…",
+        "source": "The Guardian",
+        "published": "2026-12-08T06:48:59+00:00",
+        "published_display": "12月08日 13:48",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+        "category": "international",
+        "priority": 4
+      }
+    ],
+    "finance": [
+      {
+        "id": "ccd3aedf41e6",
+        "title": "AFC Invests $306 Million in African Power Developer Gridworks",
+        "summary": "is investing $306 million in electricity developer Gridworks Development Partners LLP, to help fund the construction and expansion of transmission and distribution networks across the continent.",
+        "source": "Bloomberg",
+        "published": "2026-12-08T07:38:39+00:00",
+        "published_display": "12月08日 14:38",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-08/afc-invests-306-million-in-african-power-developer-gridworks",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "12ededef2046",
+        "title": "British American Tobacco Announces £1.5 Billion Share Buyback",
+        "summary": "Plus, oil majors’ outsized influence on the FTSE 100",
+        "source": "Bloomberg",
+        "published": "2026-12-08T07:38:00+00:00",
+        "published_display": "12月08日 14:38",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/british-american-tobacco-announces-1-5-billion-share-buyback",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "045aaf828beb",
+        "title": "Small Caps Set to End Years of Underperformance: Taking Stock",
+        "summary": "Small caps are set to snap half a decade of underperformance against larger peers, attracting investors looking to diversify from the AI trade with valuations that remain enticing.",
+        "source": "Bloomberg",
+        "published": "2026-12-08T07:19:46+00:00",
+        "published_display": "12月08日 14:19",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-08/small-caps-set-to-end-years-of-underperformance-taking-stock",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "006ca6f1afc0",
+        "title": "Oil Supertankers Bound for Fujairah U-Turn After Recent Attacks",
+        "summary": "A couple of Japanese-controlled oil supertankers heading to Fujairah have paused in the Arabian Sea, a possible sign shipowners are becoming wary of picking up crude in the trans-shipment area following multiple attacks in recent days.",
+        "source": "Bloomberg",
+        "published": "2026-12-08T07:04:37+00:00",
+        "published_display": "12月08日 14:04",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-08/oil-supertankers-bound-for-fujairah-u-turn-after-recent-attacks",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "175b1198b4d2",
+        "title": "India Orders Release of Seized Scotch Whisky Amid UK Trade Row",
+        "summary": "India has ordered conditional release of seized shipments of bulk Scotch whisky, weeks after businesses raised concerns over the held up goods following an import duty dispute.",
+        "source": "Bloomberg",
+        "published": "2026-12-08T06:57:13+00:00",
+        "published_display": "12月08日 13:57",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-08/india-orders-release-of-seized-scotch-whisky-amid-uk-trade-row",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "57966374055d",
+        "title": "Brazil Unveils Debut Panda Bond as Lula Strengthens China Links",
+        "summary": "Brazil revealed plans for its inaugural panda bond in China’s domestic debt market as it looks to deepen financial ties with its largest trading partner.",
+        "source": "Bloomberg",
+        "published": "2026-12-08T06:55:08+00:00",
+        "published_display": "12月08日 13:55",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-08/brazil-unveils-debut-panda-bond-domestic-debt-market-lula-strengthens-china-links",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "580b6bd4e8d3",
+        "title": "Kenya Court Rules Trump’s America First Health Deal Violated Law",
+        "summary": "A Kenyan high court has quashed a $2.5 billion US health deal, saying provisions on sharing health data were unconstitutional for violating privacy.",
+        "source": "Bloomberg",
+        "published": "2026-12-08T06:54:18+00:00",
+        "published_display": "12月08日 13:54",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-08/kenya-court-rules-trump-america-first-health-deal-violated-law",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "93b67f1b8a2d",
+        "title": "JPMorgan Cuts Korea’s Kospi Target by 42% as AI Trade Stutters",
+        "summary": "Strategists at JPMorgan Chase & Co. cut their Korean stock target by 42% due to deteriorating investor sentiment on AI, reversing course after a series of hikes earlier this year.",
+        "source": "Bloomberg",
+        "published": "2026-12-08T06:53:56+00:00",
+        "published_display": "12月08日 13:53",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-slashes-kospi-korean-stock-target-ai-trade-stutters",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "bf19da86539f",
+        "title": "FTSE 100 Live Updates: UK Stocks Set to Lag Market Rebound",
+        "summary": "来源暂未在 RSS 中提供摘要，请打开原文查看报道详情。",
+        "source": "Bloomberg",
+        "published": "2026-12-08T06:49:56+00:00",
+        "published_display": "12月08日 13:49",
+        "url": "https://www.bloomberg.com/news/live-blog/2026-12-08/ftse-100-live-updates-pound-gilts-bonds-bat-ai-trade-nvidia-oil-prices-what-s-moving-uk-markets-right-now-markets-today-mxecagha",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "f4a10c34ee6e",
+        "title": "UK’s Grid Operator Warns of Tight Power Supplies for Second Day",
+        "summary": "The UK faces yet another electricity squeeze on Tuesday, calling on generators to make additional capacity available as the buffer of spare supply fell below required levels.",
+        "source": "Bloomberg",
+        "published": "2026-12-08T06:37:11+00:00",
+        "published_display": "12月08日 13:37",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-08/uk-grid-national-energy-system-operator-neso-warns-tight-power-supplies-second-day",
+        "category": "finance",
+        "priority": 5
+      }
+    ],
+    "technology": [
+      {
+        "id": "ebc9280f8e85",
+        "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+        "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+        "source": "Ars Technica",
+        "published": "2026-12-08T02:25:21+00:00",
+        "published_display": "12月08日 09:25",
+        "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "2343c14ddcd1",
+        "title": "Instinct and DoorDash team up for agent-led deliveries",
+        "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+        "source": "TechCrunch",
+        "published": "2026-12-07T23:21:34+00:00",
+        "published_display": "12月08日 06:21",
+        "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "2cdbaf77c735",
+        "title": "Recovered files expose years of bar exam tampering in Arkansas",
+        "summary": "Alleged tampering went on for 5 years.",
+        "source": "Ars Technica",
+        "published": "2026-12-07T22:30:19+00:00",
+        "published_display": "12月08日 05:30",
+        "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "cbf04e30c1d2",
+        "title": "Seven key questions about the UK's social media ban for under-16s",
+        "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
+        "source": "BBC Technology",
+        "published": "2026-12-07T22:30:14+00:00",
+        "published_display": "12月08日 05:30",
+        "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+        "category": "technology",
+        "priority": 5
+      },
+      {
+        "id": "d17bdd3a85da",
+        "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+        "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
+        "source": "Ars Technica",
+        "published": "2026-12-07T22:07:54+00:00",
+        "published_display": "12月08日 05:07",
+        "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "81b7bc2ff08e",
+        "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+        "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+        "source": "TechCrunch",
+        "published": "2026-12-07T21:52:18+00:00",
+        "published_display": "12月08日 04:52",
+        "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "a51cace636fd",
+        "title": "California orders wireless carriers to publish accurate signal strength maps",
+        "summary": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
+        "source": "Ars Technica",
+        "published": "2026-12-07T21:41:12+00:00",
+        "published_display": "12月08日 04:41",
+        "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "efa09eb4f9bb",
+        "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+        "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+        "source": "TechCrunch",
+        "published": "2026-12-07T21:23:35+00:00",
+        "published_display": "12月08日 04:23",
+        "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "8e8c2c00b599",
+        "title": "Suno wants to redefine what counts as AI-generated music with new label",
+        "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+        "source": "TechCrunch",
+        "published": "2026-12-07T20:00:00+00:00",
+        "published_display": "12月08日 03:00",
+        "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "4759b6d8f7a5",
+        "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+        "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+        "source": "TechCrunch",
+        "published": "2026-12-07T19:56:22+00:00",
+        "published_display": "12月08日 02:56",
+        "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain",
+        "category": "technology",
+        "priority": 3
+      }
+    ],
+    "domestic": [
+      {
+        "id": "266062d97580",
+        "title": "今年已发布近百项航空器国家标准！助力“航空强国”建设",
+        "summary": "中新网12月8日电 据国家市场监督管理总局网站消息，第十六届中国国际航空航天博览会于12月7日至13日在广东省珠海市举办，本次航展既是一场航空产业的集体亮相，也是一次国家标准成果的集中检阅。近年来，市场监管总局持续加大航空器领域国家标准供给力度，加快支撑“航空强国”目标实现。今年已发布近百项航空器国家标准，覆盖从基础零部件、机载设备到供应链协同、数据管理等关键环节，助力降低全产业链交易与验证成本，支撑型号批产与国产化配套，推动“航空强国”建设从“型号突破”向“体系能力”跃升，为产业规模化、规范化发展筑牢技术底座。",
+        "source": "中国新闻网·财经",
+        "published": "2026-12-08T07:50:14+00:00",
+        "published_display": "12月08日 14:50",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744892.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "f1e5fdb9bef2",
+        "title": "青海15年累计新能源发电量突破4000亿千瓦时",
+        "summary": "中新社西宁12月8日电 (李隽 王国栋)中国国家电网青海省电力公司(国网青海电力)8日消息，2011年以来，青海省新能源累计发电量突破4000亿千瓦时大关，达4047.5亿千瓦时。",
+        "source": "中国新闻网·财经",
+        "published": "2026-12-08T07:48:56+00:00",
+        "published_display": "12月08日 14:48",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744889.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "70a1c591cbcf",
+        "title": "这份名单，关系我国产业发展主动权",
+        "summary": "12月4日，工业和信息化部公布2026年国家先进制造业集群名单，上海人工智能集群、杭甬绍台机器人集群、广深珠低空装备集群等16个集群入选。至此，我国已累计培育96个国家先进制造业集群，覆盖高端装备制造、新一代信息技术、新材料、消费品和汽车等重点领域。",
+        "source": "中国新闻网·财经",
+        "published": "2026-12-08T07:48:42+00:00",
+        "published_display": "12月08日 14:48",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744894.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "62fb653d762b",
+        "title": "（走进中国乡村）精深加工助秦巴深山好物“翻山出海”",
+        "summary": "中新社陕西镇巴12月8日电 题：精深加工助秦巴深山好物“翻山出海”",
+        "source": "中国新闻网·财经",
+        "published": "2026-12-08T07:47:08+00:00",
+        "published_display": "12月08日 14:47",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744886.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "2ab8a11b25cc",
+        "title": "人社部等16部门印发通知部署开展服务业发展促就业行动",
+        "summary": "中新网12月8日电 据人社部网站消息，日前，人力资源社会保障部等16部门印发《关于开展服务业发展促就业行动的通知》(以下简称《通知》)，坚持发展产业和促进就业同向发力，多措并举推动服务业就业质的有效提升和量的合理增长。",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-08T07:43:05+00:00",
+        "published_display": "12月08日 14:43",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744885.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "caa41f61b576",
+        "title": "中方谈太平洋战争爆发85周年：所有爱好和平的国家都应坚守和平底线",
+        "summary": "中新网北京12月8日电 (记者 张蔚然)中国外交部发言人毛宁8日主持例行记者会。",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-08T07:38:15+00:00",
+        "published_display": "12月08日 14:38",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744866.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "b7a2f98434f8",
+        "title": "美企CEO称美国不能单方面暂停AI开发 中方回应",
+        "summary": "中新网北京12月8日电 (记者 张蔚然)中国外交部发言人毛宁8日主持例行记者会。",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-08T07:35:31+00:00",
+        "published_display": "12月08日 14:35",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744880.shtml",
+        "category": "domestic",
+        "priority": 5
+      }
+    ],
+    "other": [
+      {
+        "id": "5d41b9b99f4b",
+        "title": "AI told the BBC how to build and detonate a bomb",
+        "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
+        "source": "BBC Science",
+        "published": "2026-12-08T07:30:25+00:00",
+        "published_display": "12月08日 14:30",
+        "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "c8ffe712fa1f",
+        "title": "Why are data centres such a big deal in Scotland?",
+        "summary": "At least 23 huge data centres are planned in Scotland, causing significant concern for campaigners.",
+        "source": "BBC Science",
+        "published": "2026-12-08T06:08:56+00:00",
+        "published_display": "12月08日 13:08",
+        "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "ec6294131d22",
+        "title": "Nasa releases stunning first images from Nancy Grace Roman telescope",
+        "summary": "Pictures give glimpse of telescope’s extraordinary capability and mark start of mission to scan deep space Nasa has released the first stunning images from its Nancy Grace Roman space telescope, marking the start of the observatory’s mission to map the cosmos and shed light on the dark forces that shape it. Known simply as Roman, the $4.3bn (£3.3bn) telescope has a huge field of view and crisp infrared vision to…",
+        "source": "The Guardian Science",
+        "published": "2026-12-07T20:49:31+00:00",
+        "published_display": "12月08日 03:49",
+        "url": "https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope",
+        "category": "other",
+        "priority": 3
+      },
+      {
+        "id": "84c56c831d0e",
+        "title": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
+        "summary": "Most wolves’ lives are short. But one long-lived male, with white tufts of fur on his head, points to intriguing new possibilities The life of a wolf in North America is nasty, brutish and short. If they’re not shot, trapped or poisoned by humans, they are often killed by another wolf.",
+        "source": "The Guardian Science",
+        "published": "2026-12-07T19:00:38+00:00",
+        "published_display": "12月08日 02:00",
+        "url": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
+        "category": "other",
+        "priority": 3
+      },
+      {
+        "id": "96083a2189c8",
+        "title": "Did you solve it? This biker puzzle is a ride!",
+        "summary": "The answer to today’s puzzle Earlier today I set you a puzzle by Cornell University emeritus professor and biker Michael Todd . Here it is again with the solution.",
+        "source": "The Guardian Science",
+        "published": "2026-12-07T17:00:35+00:00",
+        "published_display": "12月08日 00:00",
+        "url": "https://www.theguardian.com/science/2026/dec/07/did-you-solve-it-this-biker-puzzle-is-a-ride",
+        "category": "other",
+        "priority": 3
+      }
+    ],
+    "curiosity": [
+      {
+        "id": "24e5511fff30",
+        "title": "An Astronaut in Space Just Ran an Earth-Based Marathon by Strapping Himself to a Treadmill Aboard the International Space Station",
+        "summary": "NASA astronaut Anil Menon completed the St. Jude Memphis Marathon in 3 hours and 47 minutes during an eight-month mission on the ISS. He's the third person to complete a marathon while orbiting our planet",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-07T22:08:03+00:00",
+        "published_display": "12月08日 05:08",
+        "url": "https://www.smithsonianmag.com/smart-news/an-astronaut-in-space-just-ran-an-earth-based-marathon-by-strapping-himself-to-a-treadmill-aboard-the-international-space-station-180989993",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "2e9f4d3c55a6",
+        "title": "Decades After Looters Ransacked These Ancient Maya Sites in Guatemala, Archaeologists Are Using the Same Tunnels to Reach Untouched Royal Tombs",
+        "summary": "Deep in the jungle, archaeologists unearthed a 1,600-year-old tortilla griddle and the remains of roughly 100 people at the bottom of a burial shaft, offering fresh clues to how the powerful city-state of Teotihuacan interacted with the Maya world",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-07T22:00:38+00:00",
+        "published_display": "12月08日 05:00",
+        "url": "https://www.smithsonianmag.com/smart-news/decades-after-looters-ransakced-these-ancient-maya-sites-in-guatemala-archaeologists-are-using-the-same-tunnels-to-reach-untouched-royal-tombs-180989996",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "75d75ae7f571",
+        "title": "Marsden Grotto and Marsden Rock in South Shields, England",
+        "summary": "The history of both Marsden Rock and Marsden Grotto starts with a character called Jake Bates, also known as Jack the Blaster. Bates was a lead miner from the lead mining area of Northumberland . This fellow, finding himself homeless, blasted a cave (or opened out a small existing one) at the foot of the Marsden Cliffs to create a home.",
+        "source": "Atlas Obscura",
+        "published": "2026-12-07T21:52:00+00:00",
+        "published_display": "12月08日 04:52",
+        "url": "https://www.atlasobscura.com/places/marsden-rock",
+        "category": "curiosity",
+        "priority": 3
+      },
+      {
+        "id": "176dab189470",
+        "title": "See the First Dazzling Images Snapped by NASA's Nancy Grace Roman Space Telescope, Which Is Still En Route to Its Final Destination",
+        "summary": "Over the next several years, the telescope will capture enormous swaths of outer space in fine detail as it hunts for exoplanets, explores galaxies and probes dark matter and dark energy",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-07T21:50:14+00:00",
+        "published_display": "12月08日 04:50",
+        "url": "https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "6a1e031bf6a0",
+        "title": "Gold-covered wreaths discovered in lavish 2,200-year-old burial mound the length of a football field in Romania",
+        "summary": "Archaeologists have unearthed six bronze, wreath-shaped crowns from a massive 2,200-year-old tomb in Romania. The tomb was likely the final resting place for members of a wealthy and influential ancient Greek family. The tumulus, or funeral mound, was discovered in Mangalia, a city on the Black Sea coast of southeastern Romania, according to a translated statement from the National History Museum of Romania.",
+        "source": "Live Science",
+        "published": "2026-12-07T21:29:34+00:00",
+        "published_display": "12月08日 04:29",
+        "url": "https://www.livescience.com/archaeology/gold-covered-wreaths-discovered-in-lavish-2-200-year-old-burial-mound-the-length-of-a-football-field-in-romania",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "8edabee42b37",
+        "title": "Nancy Grace Roman telescope shows off its 'superpowers' with stunning debut photos of the universe",
+        "summary": "The first images from NASA's Nancy Grace Roman Space Telescope are here — and they're out of this world. The photos, revealed today (Dec. 7), show landscapes of glittering stellar nurseries, the chaotic heart of the Milky Way , our galaxy's closest cosmic neighbor, and a deep field of stars that captures more than 5 billion years of cosmic history in a single gigantic frame, courtesy of the telescope's impressive…",
+        "source": "Live Science",
+        "published": "2026-12-07T21:09:53+00:00",
+        "published_display": "12月08日 04:09",
+        "url": "https://www.livescience.com/space/astronomy/nancy-grace-roman-telescope-shows-off-its-superpowers-in-stunning-debut-photos-of-the-universe",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "9edefa9699f1",
+        "title": "Glow-in-the-dark scorpion found in the Atacama Desert is a never-before-seen species",
+        "summary": "Scientists have identified a newfound species of scorpion in Chile's Atacama Desert, a feat they accomplished after using ultraviolet lights to find these glowing arachnids during nighttime missions. The discovery hints that there could be many undescribed species left in the Atacama ‪—‬ the world's driest nonpolar desert ‪—‬ including some with limited and potentially threatened habitats. The newfound species,…",
+        "source": "Live Science",
+        "published": "2026-12-07T19:20:13+00:00",
+        "published_display": "12月08日 02:20",
+        "url": "https://www.livescience.com/animals/spiders-arachnids/glow-in-the-dark-scorpion-found-in-the-atacama-desert-is-a-never-before-seen-species",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "2c2675546b58",
+        "title": "How Are Bird Eggs Breakable From the Inside Yet Strong Enough to Protect Developing Chicks? Scientists Finally Crack the Paradox",
+        "summary": "A team analyzed softball-size emu eggs and found that the stretchy inner membrane and a layer of odd microstructures in the rigid, calcified shell play important roles",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-07T15:00:00+00:00",
+        "published_display": "12月07日 22:00",
+        "url": "https://www.smithsonianmag.com/smart-news/how-are-bird-eggs-breakable-from-the-inside-yet-strong-enough-to-protect-developing-chicks-scientists-finally-crack-the-paradox-180989987",
+        "category": "curiosity",
+        "priority": 5
+      }
+    ]
+  },
+  "history": [
+    "2026-12-08",
+    "2026-12-07",
+    "2026-12-06",
+    "2026-12-05",
+    "2026-12-04",
+    "2026-12-03",
+    "2026-12-01"
+  ],
+  "source_failures": []
+}
