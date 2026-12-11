@@ -1,0 +1,580 @@
+{
+  "date": "2026-12-11",
+  "date_display": "2026年12月11日 · 星期五",
+  "updated": "2026-12-11T18:50:06.457314+07:00",
+  "updated_display": "18:50",
+  "sections": {
+    "international": [
+      {
+        "id": "d3ccf511cc7a",
+        "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+        "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+        "source": "BBC News",
+        "published": "2026-12-11T11:40:39+00:00",
+        "published_display": "12月11日 18:40",
+        "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "category": "international",
+        "priority": 5
+      },
+      {
+        "id": "24dbb7798cb8",
+        "title": "Trump orders scrutiny of ‘pardon industry’ while becoming an honorary FBI agent | First Thing",
+        "summary": "US president also issues executive order seeking stronger action against minors who commit violent offenses. Plus an astounding revelation about William Shakespeare Good morning. Donald Trump has asked lawyers for the White House to gather information about the lucrative industry surrounding presidential pardons after a string of high-profile clemency cases faced scrutiny for having monetary ties to the…",
+        "source": "The Guardian",
+        "published": "2026-12-11T11:27:05+00:00",
+        "published_display": "12月11日 18:27",
+        "url": "https://www.theguardian.com/us-news/2026/dec/11/first-thing-trump-scrutiny-pardon-industry-honorary-fbi-agent",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "b103665dece1",
+        "title": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
+        "summary": "Eyeing political and legal pressure, the fallen leader pledges to topple the 'evil, leftist and dangerous government'.",
+        "source": "Al Jazeera",
+        "published": "2026-12-11T11:26:09+00:00",
+        "published_display": "12月11日 18:26",
+        "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "3be41be877c5",
+        "title": "Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live",
+        "summary": "A security researcher claims he discovered security flaws in immigration systems of six nations The cost of Palantir’s controversial NHS England medical data contract has soared to more than triple the original sum, taking its price to more than half a billion pounds. The £570m bill was approved by HM Treasury last month as the government decided to extend the US data company’s deal to operate the NHS “federated…",
+        "source": "The Guardian",
+        "published": "2026-12-11T11:18:19+00:00",
+        "published_display": "12月11日 18:18",
+        "url": "https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "3fa350ced0ce",
+        "title": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
+        "summary": "There are growing hopes a shutdown can be avoided after Republican leaders ditched plans to push through broader spending package Sign up for the Breaking News US email to get newsletter alerts in your inbox After Chuck Schumer announced he would not seek re-election to the US Senate in a couple of years’ time, Alexandria Ocasio-Cortez, the progressive congresswoman from New York, announced she would run to…",
+        "source": "The Guardian",
+        "published": "2026-12-11T11:18:02+00:00",
+        "published_display": "12月11日 18:18",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "e0d9ddcbfd20",
+        "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+        "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+        "source": "BBC News",
+        "published": "2026-12-11T11:15:53+00:00",
+        "published_display": "12月11日 18:15",
+        "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+        "category": "international",
+        "priority": 5
+      },
+      {
+        "id": "5a4dfcf8f6c7",
+        "title": "French PM survives no-confidence motions over social security budget plans for 2027 – Europe live",
+        "summary": "Sébastien Lecornu has made a concession to Marine Le Pen’s National Rally in a bid to win their support Let’s pivot to Ukraine, where the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case. “The circumstances of the explosion are being established. The pre-trial investigation…",
+        "source": "The Guardian",
+        "published": "2026-12-11T11:10:57+00:00",
+        "published_display": "12月11日 18:10",
+        "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "c108feb52a70",
+        "title": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
+        "summary": "Iran already bans Israel-linked ships from the Strait of Hormuz, so how does this new ban change things?",
+        "source": "Al Jazeera",
+        "published": "2026-12-11T11:05:38+00:00",
+        "published_display": "12月11日 18:05",
+        "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "3bff4e5e0b86",
+        "title": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
+        "summary": "Security researcher says he gained access to information of world leaders and royals including Harry and Meghan UK politics live – latest updates Europe live – latest updates The UK government is urgently investigating claims a security researcher accessed the personal information of world leaders, including passports and visa information of prime ministers and royals, after finding security holes in the systems…",
+        "source": "The Guardian",
+        "published": "2026-12-11T11:04:05+00:00",
+        "published_display": "12月11日 18:04",
+        "url": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "43cc46385e18",
+        "title": "AI is about to bestow income inequality we’ve never seen before",
+        "summary": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines Are Americans ready for the wave of inequality that is about to overcome them? The burst in income inequality that artificial intelligence is about to bestow on the economy will not look like the inequality we have come to know so well, between different ends of the labor market. While it is early…",
+        "source": "The Guardian",
+        "published": "2026-12-11T11:00:04+00:00",
+        "published_display": "12月11日 18:00",
+        "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+        "category": "international",
+        "priority": 4
+      }
+    ],
+    "finance": [
+      {
+        "id": "29dae7c5033b",
+        "title": "Nvidia’s $952 Billion Rally Fades as Markets Turn",
+        "summary": "Nvidia’s crisis is keeping tech stocks under water.",
+        "source": "Bloomberg",
+        "published": "2026-12-11T11:41:46+00:00",
+        "published_display": "12月11日 18:41",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/nvidia-s-952-billion-rally-fades-as-markets-turn",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "5c4e600bf03f",
+        "title": "India IPO Fundraising Hits Record for Third Straight Year",
+        "summary": "India’s initial public offerings have raised a record 1.97 trillion rupees ($21.3 billion) this year, marking a third consecutive annual high as companies capitalize on a sharp rebound in stocks and robust investor demand.",
+        "source": "Bloomberg",
+        "published": "2026-12-11T11:38:15+00:00",
+        "published_display": "12月11日 18:38",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/india-ipo-fundraising-hits-record-for-third-straight-year",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "0000c9bcfce6",
+        "title": "Anthropic (ANT) IPO Analyst Recommendations Due as AI Stock Fears Linger",
+        "summary": "Analysts at Anthropic PBC’s IPO underwriting banks will deliver their recommendations Monday, testing the investor enthusiasm that fueled the company’s record-setting debut after the stock was briefly caught up in the AI selloff.",
+        "source": "Bloomberg",
+        "published": "2026-12-11T11:15:18+00:00",
+        "published_display": "12月11日 18:15",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/anthropic-ant-ipo-analyst-recommendations-due-as-ai-stock-fears-linger",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "f3efa36fb46b",
+        "title": "BofA’s Hartnett Staying Risk-Off Until Policymakers Flip to Cuts",
+        "summary": "Bank of America Corp.’s Michael Hartnett said investors should only buy riskier assets once policymakers flip to cutting interest rates and there have been large outflows from equities.",
+        "source": "Bloomberg",
+        "published": "2026-12-11T11:15:12+00:00",
+        "published_display": "12月11日 18:15",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/bofa-s-hartnett-staying-risk-off-until-policymakers-flip-to-cuts",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "d0a5ccef42fd",
+        "title": "Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout",
+        "summary": "Brent oil sank below $85 a barrel for the first time since August as an earlier risk-off mood hit global markets, adding to pressure from a robust supply outlook despite escalating attacks on tankers in the Middle East.",
+        "source": "Bloomberg",
+        "published": "2026-12-11T10:56:17+00:00",
+        "published_display": "12月11日 17:56",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/brent-oil-dives-below-85-as-surplus-outlook-compounds-tech-rout",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "4e7fbdca096e",
+        "title": "Chinese Lithium Miners Ask Zimbabwe to Delay Upcoming Export Ban",
+        "summary": "Chinese lithium miners have asked Zimbabwe to delay an export ban for nine months, as plants the government has asked them to build there to process concentrate locally won’t be ready in time.",
+        "source": "Bloomberg",
+        "published": "2026-12-11T10:34:28+00:00",
+        "published_display": "12月11日 17:34",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/chinese-lithium-miners-ask-zimbabwe-to-delay-upcoming-export-ban",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "f56303c1807d",
+        "title": "Xi Is Bracing for a Bigger Fight With Trump Beyond Trade Truce",
+        "summary": "Donald Trump struck an upbeat note ahead of his final encounter of the year with Xi Jinping by pledging to extend a trade truce with China. But the bigger test of that relationship is likely yet to come.",
+        "source": "Bloomberg",
+        "published": "2026-12-11T10:30:00+00:00",
+        "published_display": "12月11日 17:30",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/xi-is-bracing-for-a-bigger-fight-with-trump-beyond-trade-truce",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "be53e22e885e",
+        "title": "UK economy stalls in October but overall growth robust",
+        "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+        "source": "BBC Business",
+        "published": "2026-12-11T10:07:51+00:00",
+        "published_display": "12月11日 17:07",
+        "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "4d8280430841",
+        "title": "Continental Seeks Botswana Bourse Waiver After Below-Target IPO",
+        "summary": "Continental Reinsurance Holdings Ltd. is seeking a waiver of the Botswana bourse’s 30% free-float requirement for a main board listing after its recent initial public offer fell short of the original target.",
+        "source": "Bloomberg",
+        "published": "2026-12-11T09:59:02+00:00",
+        "published_display": "12月11日 16:59",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/continental-seeks-botswana-bourse-waiver-after-below-target-ipo",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "8c81405a7b65",
+        "title": "US Stock Futures Erase Losses Amid Technical Support, Lower Oil",
+        "summary": "US stock index futures erased earlier losses, finding technical support as dip buyers stepped in following Thursday’s selloff, while lower oil prices also offered some relief.",
+        "source": "Bloomberg",
+        "published": "2026-12-11T09:11:18+00:00",
+        "published_display": "12月11日 16:11",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday",
+        "category": "finance",
+        "priority": 5
+      }
+    ],
+    "technology": [
+      {
+        "id": "85cd401033ac",
+        "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+        "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+        "source": "BBC Technology",
+        "published": "2026-12-11T11:02:30+00:00",
+        "published_display": "12月11日 18:02",
+        "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+        "category": "technology",
+        "priority": 5
+      },
+      {
+        "id": "017eb50ecb79",
+        "title": "The passport data of world leaders was exposed by flaws in border systems",
+        "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
+        "source": "Ars Technica",
+        "published": "2026-12-11T11:00:59+00:00",
+        "published_display": "12月11日 18:00",
+        "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "f5ce7f711bc0",
+        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+        "source": "TechCrunch",
+        "published": "2026-12-11T07:41:20+00:00",
+        "published_display": "12月11日 14:41",
+        "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "a4bc69d45222",
+        "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+        "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+        "source": "TechCrunch",
+        "published": "2026-12-11T06:13:00+00:00",
+        "published_display": "12月11日 13:13",
+        "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "263e403ca27c",
+        "title": "Nvidia’s stock gives back its Huang bump entirely",
+        "summary": "Jensen Huang received a hero's welcome on Nov. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+        "source": "TechCrunch",
+        "published": "2026-12-11T00:55:42+00:00",
+        "published_display": "12月11日 07:55",
+        "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "a6c1f64a8a32",
+        "title": "It shouldn’t be this easy to launch an online smear campaign",
+        "summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
+        "source": "TechCrunch",
+        "published": "2026-12-10T23:08:36+00:00",
+        "published_display": "12月11日 06:08",
+        "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "9400ba88581c",
+        "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+        "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+        "source": "TechCrunch",
+        "published": "2026-12-10T22:56:36+00:00",
+        "published_display": "12月11日 05:56",
+        "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "8097fd87a03b",
+        "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+        "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+        "source": "Ars Technica",
+        "published": "2026-12-10T22:31:22+00:00",
+        "published_display": "12月11日 05:31",
+        "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "945a4ab452ed",
+        "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+        "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+        "source": "TechCrunch",
+        "published": "2026-12-10T22:26:15+00:00",
+        "published_display": "12月11日 05:26",
+        "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "c91adfae21f7",
+        "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+        "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+        "source": "TechCrunch",
+        "published": "2026-12-10T21:58:08+00:00",
+        "published_display": "12月11日 04:58",
+        "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims",
+        "category": "technology",
+        "priority": 3
+      }
+    ],
+    "domestic": [
+      {
+        "id": "ea7e6f2c4bb9",
+        "title": "模拟寒潮大风天气险情 平陆运河通航以来首次水上突发事件综合应急演练举行",
+        "summary": "12月11日，“平陆运河水上突发事件综合应急演练”在平陆运河新福水上服务区(主会场)和钦州水上服务区(分会场)同步举行。演练模拟寒潮大风天气下多重险情叠加的复杂局面。",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-11T11:48:00+00:00",
+        "published_display": "12月11日 18:48",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747120.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "a760f2fe9fc6",
+        "title": "“通”当选2026海峡两岸年度汉字",
+        "summary": "中新社台北12月11日电 (记者 路梅)由两岸机构共同举办的2026海峡两岸年度汉字评选活动，11日在台北揭晓结果，“通”字以逾139万票当选。",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-11T11:37:10+00:00",
+        "published_display": "12月11日 18:37",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747107.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "7d1bee1c3f6e",
+        "title": "中国牵头制定的全球首个法定数字货币ISO国际标准发布",
+        "summary": "中新社北京12月11日电 (陶思阅)中国央行11日消息，经国际标准化组织(ISO)批准，由中国牵头制定的全球首个法定数字货币ISO国际标准，即《数字货币硬件钱包安全参考模型》(ISO13133:2026)于近日发布。",
+        "source": "中国新闻网·财经",
+        "published": "2026-12-11T11:14:22+00:00",
+        "published_display": "12月11日 18:14",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747109.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "2edf322c3842",
+        "title": "海外华人科技社团境内代表处集聚区（天津）交流活动举行 9组中外机构签约",
+        "summary": "中新网天津12月11日电 (记者 周亚强)2026年度海外华人科技社团境内代表处集聚区(天津)交流活动8日至11日在天开高教科创园举行。活动以“智联四海·创聚天津”为主题，9组中外机构现场集中签约，来自多个国家的海外华人科技社团代表及国内有关省市科协负责人等280余人参会。",
+        "source": "中国新闻网·财经",
+        "published": "2026-12-11T11:09:14+00:00",
+        "published_display": "12月11日 18:09",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747089.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "6c5c23fae891",
+        "title": "安徽深化药品监管改革 一年来获批药品批准文号219个",
+        "summary": "中新网合肥12月11日电 (记者 储玮玮)安徽省药监局局长马旭升11日在安徽省人民政府新闻办公室举行的新闻发布会上介绍，《安徽省深化药品医疗器械监管全过程改革促进医药产业高质量发展的若干措施》实施一年来成效明显，全省获批药品批准文号219个。",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-11T11:08:56+00:00",
+        "published_display": "12月11日 18:08",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747087.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "bf02ea363678",
+        "title": "（经济观察）中央经济工作会议为民营企业送三颗“定心丸”",
+        "summary": "中新社北京12月11日电 (记者 刘亮)中央经济工作会议12月9日至10日在北京举行。从优化金融供给到解决拖欠账款问题，一系列政策部署为明年民营企业发展送上“定心丸”。",
+        "source": "中国新闻网·财经",
+        "published": "2026-12-11T11:04:48+00:00",
+        "published_display": "12月11日 18:04",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747079.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "735f0d0d2dd9",
+        "title": "李强主持召开国务院常务会议",
+        "summary": "来源暂未在 RSS 中提供摘要，请打开原文查看报道详情。",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-11T10:58:43+00:00",
+        "published_display": "12月11日 17:58",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747083.shtml",
+        "category": "domestic",
+        "priority": 5
+      }
+    ],
+    "other": [
+      {
+        "id": "1868b6f8237f",
+        "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+        "summary": "Nick Cheales, from Peebles, has cleared away huge swathes of Himalayan balsam along the River Tweed.",
+        "source": "BBC Science",
+        "published": "2026-12-11T09:28:48+00:00",
+        "published_display": "12月11日 16:28",
+        "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "072360f27dcc",
+        "title": "Rare cat-sized crocodile roamed land in North America 100m years ago, study finds",
+        "summary": "Scientists discover that rare species previously only found in Asia and Europe hunted on land in what is today Idaho A crocodile ancestor the size of a house cat hunted small animals 100m years ago on land in what today is Idaho – rather than prowl swamps, marshes and other waters like its modern descendants, according to a new study describing North America’s first known example of a rare species previously only…",
+        "source": "The Guardian Science",
+        "published": "2026-12-11T09:00:10+00:00",
+        "published_display": "12月11日 16:00",
+        "url": "https://www.theguardian.com/us-news/2026/dec/11/crocodile-ancestor-cat-idaho-discovery",
+        "category": "other",
+        "priority": 3
+      },
+      {
+        "id": "dca8e39fc925",
+        "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+        "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
+        "source": "BBC Science",
+        "published": "2026-12-11T06:02:24+00:00",
+        "published_display": "12月11日 13:02",
+        "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "c7705ac1771f",
+        "title": "BBC Inside Science",
+        "summary": "The latest from the 2026 American Geophysical Union meeting in San Francisco.",
+        "source": "BBC Science",
+        "published": "2026-12-10T21:00:00+00:00",
+        "published_display": "12月11日 04:00",
+        "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "a09f35e4fdf2",
+        "title": "The future of weed killing features AI, lasers and maybe a huge reduction in pesticides",
+        "summary": "Plants are simply not expecting to be laser-blasted, researchers say, one of many reasons the latest tools can sharply cut toxic chemicals and costs for farmers Rutgers University professor Thierry Besançon once traded the lush stone fruit fields of Lorraine in his native France for wheat, sorghum and corn in the US state of North Carolina. For the scientist, who had tended specialty produce such as mirabelle…",
+        "source": "The Guardian Science",
+        "published": "2026-12-10T13:00:28+00:00",
+        "published_display": "12月10日 20:00",
+        "url": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
+        "category": "other",
+        "priority": 3
+      }
+    ],
+    "curiosity": [
+      {
+        "id": "23a20a3b2fd4",
+        "title": "“风景”变“课堂” 海南环岛专列引游人来康养旅居",
+        "summary": "中新网海口12月11日电 (记者 张茜翼)一趟环岛专列，把课堂搬进航天城、雨林和深海；一张疗休养车票，让职工在行走中读懂海南自贸港。",
+        "source": "中国新闻网·社会",
+        "published": "2026-12-11T11:41:14+00:00",
+        "published_display": "12月11日 18:41",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747112.shtml",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "9b7cbf99bb1e",
+        "title": "重庆全面加强鸟类等陆生野生动物保护",
+        "summary": "中新网重庆12月11日电 (梁钦卿)重庆市林业局11日对外公布，重庆市第6号总林长令——《关于全面加强鸟类等陆生野生动物保护的令》近日发布，聚焦鸟类等陆生野生动物非法捕猎贩卖、栖息地保护、致害补偿、收容救护、执法监管等内容，开展保护鸟类活动和打击非法捕猎贩卖鸟类专项行动。",
+        "source": "中国新闻网·社会",
+        "published": "2026-12-11T11:12:44+00:00",
+        "published_display": "12月11日 18:12",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747086.shtml",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "0d3e6a4e9f74",
+        "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
+        "summary": "Ancient Egypt has captivated people for millennia; even the ancient Egyptians themselves were entranced by the Egyptians who had come before them. But if you walk into a museum today, you'll probably see exhibits that focus exclusively on the pharaohs. What's often missing is the individual and what their daily life was like.",
+        "source": "Live Science",
+        "published": "2026-12-11T10:00:00+00:00",
+        "published_display": "12月11日 17:00",
+        "url": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "8e41a960bc78",
+        "title": "NASA may have just discovered an unknown structure at the edge of the solar system",
+        "summary": "An ever-changing \"shield\" at the edge of our solar system is likely protecting Earth from the universe's harshest radiation, new NASA findings reveal. Using data from a mission called the Interstellar Mapping and Acceleration Probe (IMAP), NASA spotted evidence of a previously unseen deep-space filament at the boundary of the heliosphere — the region of our solar system where particles from the sun blanket the…",
+        "source": "Live Science",
+        "published": "2026-12-10T21:42:20+00:00",
+        "published_display": "12月11日 04:42",
+        "url": "https://www.livescience.com/space/astronomy/nasa-may-have-just-discovered-an-unknown-structure-at-the-edge-of-the-solar-system-and-its-protecting-us-from-deep-space",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "95575d734914",
+        "title": "Princess Diana's Iconic 'Revenge Dress' Sat in a Wooden Chest in Scotland for Decades. It Just Sold for a Record $7.2 Million at Auction",
+        "summary": "The black silk dress first made headlines as Diana's supposed response to her then-estranged husband's infidelity. Now, it's making history once again as the most expensive fashion garment ever sold at auction",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-10T21:08:00+00:00",
+        "published_display": "12月11日 04:08",
+        "url": "https://www.smithsonianmag.com/smart-news/princess-dianas-iconic-revenge-dress-sat-in-a-wooden-chest-in-scotland-for-decades-it-just-sold-for-a-record-7-million-at-auction-180990019",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "8af524000a72",
+        "title": "El Niño Has Been Sending Sea-Level Raising Kelvin Waves to California's Coast—and Another One Might Arrive Next Week",
+        "summary": "The Golden State has had a rough autumn season, with record-breaking high tides causing damage along its coastline. Unfortunately, there will be more flood-risk events this month",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-10T19:45:14+00:00",
+        "published_display": "12月11日 02:45",
+        "url": "https://www.smithsonianmag.com/smart-news/el-nino-has-been-sending-sea-level-raising-kelvin-waves-to-californias-coast-and-another-one-might-arrive-next-week-180990017",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "c1a1f36717ba",
+        "title": "Rare traces of Charlemagne's ninth-century invasions of Bohemia discovered in Czech Republic",
+        "summary": "Archaeologists have unearthed rare evidence of the ninth-century military invasions of Charlemagne , the ruler of the Frankish Empire who was also known as Charles the Great. They uncovered traces of two army camps and dozens of metal artifacts in a forest in the Czech Republic. The researchers think the camps were set up so Charlemagne's forces could attack a nearby hillfort built by local Slavic defenders.",
+        "source": "Live Science",
+        "published": "2026-12-10T19:08:21+00:00",
+        "published_display": "12月11日 02:08",
+        "url": "https://www.livescience.com/archaeology/rare-traces-of-charlemagnes-ninth-century-invasions-of-bohemia-discovered-in-czech-republic",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "6c71a82cf87f",
+        "title": "These Iconic, Fearsome Velociraptors May Have Belonged to Four Different Species, According to New Research",
+        "summary": "Scientists first described the most famous species of this turkey-size predator—Velociraptor mongoliensis—around 100 years ago. But a new statistical model trained on crocodile skulls hints that some V. mongoliensis specimens belong to three previously undescribed species",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-10T16:00:00+00:00",
+        "published_display": "12月10日 23:00",
+        "url": "https://www.smithsonianmag.com/smart-news/these-iconic-fearsome-velociraptors-may-have-belonged-to-four-different-species-according-to-new-research-180990010",
+        "category": "curiosity",
+        "priority": 5
+      }
+    ]
+  },
+  "history": [
+    "2026-12-11",
+    "2026-12-10",
+    "2026-12-09",
+    "2026-12-08",
+    "2026-12-07",
+    "2026-12-06",
+    "2026-12-05"
+  ],
+  "source_failures": []
+}
