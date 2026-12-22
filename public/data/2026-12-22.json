@@ -1,0 +1,580 @@
+{
+  "date": "2026-12-22",
+  "date_display": "2026年12月22日 · 星期二",
+  "updated": "2026-12-22T10:35:40.113434+07:00",
+  "updated_display": "10:35",
+  "sections": {
+    "international": [
+      {
+        "id": "bdc5f599cf08",
+        "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in SA amid catastrophic bushfire conditions",
+        "summary": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Almost 11,000 homes and businesses in South Australia have had their power cut as a precaution as firefighters battle catastrophic bushfire conditions. Millions of people in Victoria, South Australia and Tasmania were facing a…",
+        "source": "The Guardian",
+        "published": "2026-12-22T03:29:38+00:00",
+        "published_display": "12月22日 10:29",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "8338246394fb",
+        "title": "UN Security Council recommends Catherine Pollard as interim chief",
+        "summary": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
+        "source": "Al Jazeera",
+        "published": "2026-12-22T03:03:14+00:00",
+        "published_display": "12月22日 10:03",
+        "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "4a7be11989c6",
+        "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
+        "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans players Isaac Heeney and Chad Warner have foreshadowed defamation action against two women who accused them of sexual assault and their lawyers in the latest chapter of the Pullman hotel scandal. The AFL club confirmed on Monday that Heeney and…",
+        "source": "The Guardian",
+        "published": "2026-12-22T02:35:45+00:00",
+        "published_display": "12月22日 09:35",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "d472a7c01335",
+        "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+        "summary": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
+        "source": "Al Jazeera",
+        "published": "2026-12-22T02:17:27+00:00",
+        "published_display": "12月22日 09:17",
+        "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "282361975453",
+        "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+        "summary": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
+        "source": "Al Jazeera",
+        "published": "2026-12-22T02:00:14+00:00",
+        "published_display": "12月22日 09:00",
+        "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "2385632df8f9",
+        "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+        "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, Jess Wilson, vowed once again to “get straight to work”. “Victorians are trusting us get straight to work. They voted for safer…",
+        "source": "The Guardian",
+        "published": "2026-12-22T01:52:46+00:00",
+        "published_display": "12月22日 08:52",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "1ee2b4c97a5c",
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+        "source": "BBC News",
+        "published": "2026-12-22T01:35:15+00:00",
+        "published_display": "12月22日 08:35",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "category": "international",
+        "priority": 5
+      },
+      {
+        "id": "b9078564cc6b",
+        "title": "Poland detains four suspected of Russia-linked arson plots",
+        "summary": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a 'prepared ambush'.",
+        "source": "Al Jazeera",
+        "published": "2026-12-22T01:12:23+00:00",
+        "published_display": "12月22日 08:12",
+        "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "1e3a05e3f300",
+        "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
+        "summary": "This live blog is now closed. House passes export-control bill in emphatic rebuke to Trump Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the…",
+        "source": "The Guardian",
+        "published": "2026-12-22T00:59:17+00:00",
+        "published_display": "12月22日 07:59",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "bd9e0ccb5ddb",
+        "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+        "summary": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+        "source": "Al Jazeera",
+        "published": "2026-12-22T00:00:00+00:00",
+        "published_display": "12月22日 07:00",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      }
+    ],
+    "finance": [
+      {
+        "id": "e24bfe292296",
+        "title": "US passes bill to ban prediction market bets on death and war",
+        "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+        "source": "BBC Business",
+        "published": "2026-12-22T02:55:57+00:00",
+        "published_display": "12月22日 09:55",
+        "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "0e85c3ff9ecc",
+        "title": "India Banking Cash Crunch Deepens as Government Spending Slows",
+        "summary": "The RBI has so far kept overnight borrowing costs in check by injecting cash through short-term operations.",
+        "source": "Bloomberg",
+        "published": "2026-12-22T02:30:53+00:00",
+        "published_display": "12月22日 09:30",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/india-banking-cash-crunch-deepens-as-government-spending-slows",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "035488c9a686",
+        "title": "India Finds Trade Allies in West to Counter China’s Dominance",
+        "summary": "India is increasingly aligning its trade and strategic interests with Western nations as China’s growing economic dominance and tariff wars reshape the world order.",
+        "source": "Bloomberg",
+        "published": "2026-12-22T02:30:00+00:00",
+        "published_display": "12月22日 09:30",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/india-finds-trade-allies-in-west-to-counter-china-s-dominance",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "ae8bb01886e7",
+        "title": "Akasa Air Eyes New Jet Order Within Two Years, India IPO by 2030",
+        "summary": "Akasa Air plans to order more aircraft within the next two years and is targeting an initial public offering by 2030, as India’s youngest airline seeks to challenge the dominance of IndiGo and Air India Ltd.",
+        "source": "Bloomberg",
+        "published": "2026-12-22T01:00:00+00:00",
+        "published_display": "12月22日 08:00",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "dfec35369bce",
+        "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+        "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+        "source": "BBC Business",
+        "published": "2026-12-22T00:01:13+00:00",
+        "published_display": "12月22日 07:01",
+        "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "1b95ff95c8d0",
+        "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+        "summary": "Gold held a loss as a recent rise in energy prices stoked inflation concerns, lifting US Treasury yields and expectations for further Federal Reserve rate hikes.",
+        "source": "Bloomberg",
+        "published": "2026-12-21T23:45:50+00:00",
+        "published_display": "12月22日 06:45",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "a946f874494a",
+        "title": "Latest Oil Market News and Analysis for Dec. 22",
+        "summary": "Oil held a run of gains, with ship attacks in the Middle East and a meeting between Israel’s new leader and President Donald Trump in focus.",
+        "source": "Bloomberg",
+        "published": "2026-12-21T23:02:32+00:00",
+        "published_display": "12月22日 06:02",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "2b5902a2796d",
+        "title": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
+        "summary": "The chief executive of South Korea’s Meritz Financial Group Inc. repeats a mantra so often that it’s emblazoned on the company’s webpage: a minority shareholder’s share is worth just as much as a major owner’s.",
+        "source": "Bloomberg",
+        "published": "2026-12-21T23:00:00+00:00",
+        "published_display": "12月22日 06:00",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/korea-turns-to-ceo-behind-1-800-rally-to-fix-its-stock-market",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "f201ea06f41e",
+        "title": "Chinese-Built Railway Offers Hope to Malaysia’s Poor East Coast",
+        "summary": "For Ahmad Nazri Che Omar, the opening this month of a railway linking Malaysia’s impoverished northeast to its prosperous west coast couldn’t come soon enough.",
+        "source": "Bloomberg",
+        "published": "2026-12-21T23:00:00+00:00",
+        "published_display": "12月22日 06:00",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/chinese-built-railway-offers-hope-to-malaysia-s-poor-east-coast",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "1591ea9c0288",
+        "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
+        "summary": "Even as the war in the Middle East squeezes the global liquefied natural gas market, the industry is bracing for a $300 billion avalanche of new supply that threatens to turn a shortage into a glut.",
+        "source": "Bloomberg",
+        "published": "2026-12-21T23:00:00+00:00",
+        "published_display": "12月22日 06:00",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge",
+        "category": "finance",
+        "priority": 5
+      }
+    ],
+    "technology": [
+      {
+        "id": "a9d71f549fb4",
+        "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+        "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+        "source": "Ars Technica",
+        "published": "2026-12-21T22:11:56+00:00",
+        "published_display": "12月22日 05:11",
+        "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "50c18b99e2fd",
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+        "source": "TechCrunch",
+        "published": "2026-12-21T21:55:48+00:00",
+        "published_display": "12月22日 04:55",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "7dd2e5e7848e",
+        "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+        "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+        "source": "TechCrunch",
+        "published": "2026-12-21T21:46:02+00:00",
+        "published_display": "12月22日 04:46",
+        "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "f1e5e454aaec",
+        "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+        "summary": "Developers are turning free data export into shareable cards.",
+        "source": "Ars Technica",
+        "published": "2026-12-21T21:44:38+00:00",
+        "published_display": "12月22日 04:44",
+        "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "3880b4663ec0",
+        "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+        "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+        "source": "TechCrunch",
+        "published": "2026-12-21T21:41:00+00:00",
+        "published_display": "12月22日 04:41",
+        "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "6d7f51d51a1d",
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+        "source": "TechCrunch",
+        "published": "2026-12-21T21:35:40+00:00",
+        "published_display": "12月22日 04:35",
+        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "9de31e654a0d",
+        "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+        "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+        "source": "TechCrunch",
+        "published": "2026-12-21T21:31:09+00:00",
+        "published_display": "12月22日 04:31",
+        "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "538f497f92c7",
+        "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+        "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+        "source": "Ars Technica",
+        "published": "2026-12-21T21:31:05+00:00",
+        "published_display": "12月22日 04:31",
+        "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "3a7e46b4e59b",
+        "title": "When AI can outthink us, what still makes humans special?",
+        "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+        "source": "Ars Technica",
+        "published": "2026-12-21T21:08:03+00:00",
+        "published_display": "12月22日 04:08",
+        "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "041cdce2b51a",
+        "title": "Robots build solar farms as US solar power growth faces labor shortage",
+        "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+        "source": "Ars Technica",
+        "published": "2026-12-21T20:29:59+00:00",
+        "published_display": "12月22日 03:29",
+        "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
+        "category": "technology",
+        "priority": 4
+      }
+    ],
+    "domestic": [
+      {
+        "id": "f9a92e3e13d7",
+        "title": "联影：把高端医疗装备的“命门”握在自己手中",
+        "summary": "中新网上海12月22日电 题：联影：把高端医疗装备的“命门”握在自己手中",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-22T03:25:13+00:00",
+        "published_display": "12月22日 10:25",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752803.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "396a6756a52f",
+        "title": "中国快递年业务量首次突破2000亿件",
+        "summary": "中新社北京12月22日电 (记者 王梦瑶)记者22日从中国国家邮政局获悉，12月21日，2026年中国第2000亿件快件产生，是一票从浙江杭州发往内蒙古乌兰察布的算力服务器。从2021年快递年业务量首次突破1000亿件，到2026年迈上2000亿件新台阶，中国邮政快递市场规模持续壮大，发展质量稳步提升。",
+        "source": "中国新闻网·财经",
+        "published": "2026-12-22T03:15:24+00:00",
+        "published_display": "12月22日 10:15",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752796.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "69890a7c405e",
+        "title": "攻坚，向着高原病！",
+        "summary": "本报深壹度工作室",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-22T03:14:58+00:00",
+        "published_display": "12月22日 10:14",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752795.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "245cd608984a",
+        "title": "一个雪季挣两三万，雪场来了群“候鸟”教练",
+        "summary": "来源暂未在 RSS 中提供摘要，请打开原文查看报道详情。",
+        "source": "中国新闻网·财经",
+        "published": "2026-12-22T03:14:00+00:00",
+        "published_display": "12月22日 10:14",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752802.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "c016ac9ecde0",
+        "title": "王沪宁对越南进行正式友好访问",
+        "summary": "中新社北京12月22日电 应越南共产党邀请，中共中央政治局常委、全国政协主席王沪宁于12月20日至22日率中共代表团对越南进行正式友好访问，在河内分别同越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，越共中央书记处常务书记陈锦绣会见，同祖国阵线中央委员会主席裴氏明怀举行会谈。",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-22T03:05:46+00:00",
+        "published_display": "12月22日 10:05",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752785.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "e2e2b5854dd0",
+        "title": "“让善意成为美中关系中的暖流”",
+        "summary": "(大道之行)",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-22T03:02:47+00:00",
+        "published_display": "12月22日 10:02",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752754.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "40de856f99ff",
+        "title": "高雅艺术进校园交流活动暨二十周年成果展演举办",
+        "summary": "中新网北京12月22日电 (记者 曾玥)高雅艺术进校园交流活动暨二十周年成果展演21日晚在北京中央戏剧学院举办。展演以“花开有声 向美而行”为主题，邀请参与历届高雅艺术进校园活动的5家文艺院团与10所高校学生艺术团同台献艺，展现学校美育浸润行动扎实推进的生动实践。",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-22T02:50:55+00:00",
+        "published_display": "12月22日 09:50",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752778.shtml",
+        "category": "domestic",
+        "priority": 5
+      }
+    ],
+    "other": [
+      {
+        "id": "77233cae9249",
+        "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+        "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+        "source": "BBC Science",
+        "published": "2026-12-22T03:30:59+00:00",
+        "published_display": "12月22日 10:30",
+        "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "5ab255fd0133",
+        "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+        "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
+        "source": "BBC Science",
+        "published": "2026-12-22T01:03:42+00:00",
+        "published_display": "12月22日 08:03",
+        "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "c83572b9f72c",
+        "title": "Did you solve it? A right box of crackers",
+        "summary": "The answers to today’s puzzles Earlier today I set you some puzzles. Here they are again with solutions. A Christmas Cracker five 4s five 8s five 5s six 1s six 2s six 6s six 7s (4×4)+44/4 8+8+88/8 5×5+(5+5)/5 (1+1+1) (1+1+1) 2+2+22+2/2 6×(6−(6/(6+6)))−6 7 + 7 + 7 + 7 − 7/7 Continue reading...",
+        "source": "The Guardian Science",
+        "published": "2026-12-21T16:52:34+00:00",
+        "published_display": "12月21日 23:52",
+        "url": "https://www.theguardian.com/science/2026/dec/21/did-you-solve-it-a-right-box-of-crackers",
+        "category": "other",
+        "priority": 3
+      },
+      {
+        "id": "ccb27d73c403",
+        "title": "How to spot the peak of the Ursid meteor shower this week",
+        "summary": "The peak of the last meteor shower of the year is set to light up the night sky this week.",
+        "source": "BBC Science",
+        "published": "2026-12-21T15:00:51+00:00",
+        "published_display": "12月21日 22:00",
+        "url": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "23292b3935c1",
+        "title": "Scientists make recyclable plastic from carbon dioxide in double advance",
+        "summary": "‘Truly exciting discovery’ by Japanese chemists tackles two critical environmental challenges in one go Scientists have found a way to make recyclable plastic using carbon dioxide as an ingredient, tackling two critical environmental problems in one go. Making plastic from CO 2 that can be reused has long been an industry goal and now chemists in Japan have found a way to produce it at room temperatures, under…",
+        "source": "The Guardian Science",
+        "published": "2026-12-21T13:00:36+00:00",
+        "published_display": "12月21日 20:00",
+        "url": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
+        "category": "other",
+        "priority": 3
+      }
+    ],
+    "curiosity": [
+      {
+        "id": "a501da9c86c6",
+        "title": "从旗舰类群看雨林健康 海南发布野生兰科植物图鉴",
+        "summary": "中新网海口12月22日电 (记者 王晓斌)兰科植物依赖森林结构、特定传粉者和土壤菌根真菌，长期被视为森林健康状况的指示类群。12月21日，海南热带雨林国家公园管理局在海口发布《海南热带雨林国家公园野生兰科植物图鉴》，全书收录园区野生兰科植物107属333种。",
+        "source": "中国新闻网·社会",
+        "published": "2026-12-22T02:51:43+00:00",
+        "published_display": "12月22日 09:51",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752769.shtml",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "f2daa05d699c",
+        "title": "On the Road With a Relic of St. Francis of Assisi",
+        "summary": "In late November, a cloth soaked in the blood of St. Francis of Assisi arrived in America for a cross-country road trip. To honor the 800th anniversary of the saint’s death, Franciscan Friars Charities is exhibiting the artifact at churches and missions in 11 U.S.",
+        "source": "Atlas Obscura",
+        "published": "2026-12-21T22:06:00+00:00",
+        "published_display": "12月22日 05:06",
+        "url": "https://www.atlasobscura.com/articles/st-francis-relic-tour-across-america",
+        "category": "curiosity",
+        "priority": 3
+      },
+      {
+        "id": "4a81243adf93",
+        "title": "This Fragile, 3,300-Year-Old Ostrich-Feather Fan Was Crafted for Tutankhamun Himself to Hold. It's a Rare Look at the Pharaoh's Everyday Life",
+        "summary": "After a year of restoration, 3D scanning and custom mounting, the fragile ivory and gold accessory has a new home inside a nitrogen-sealed case at the Grand Egyptian Museum in Giza",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-21T21:38:27+00:00",
+        "published_display": "12月22日 04:38",
+        "url": "https://www.smithsonianmag.com/smart-news/this-fragile-3300-year-old-ostrich-feather-fan-was-crafted-for-tutankhamun-himself-to-hold-its-a-rare-look-at-the-pharaoh-everyday-life-180990095",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "ddad380d7a08",
+        "title": "Meet Roger, a 35-Year-Old Chimpanzee Who Just Made History After Becoming the First of His Species to Receive a Pacemaker",
+        "summary": "Earlier this year, experts diagnosed the alpha male chimp with a complete heart block, which can cause cardiac arrest. Now, thanks to medical innovations and a groundbreaking procedure, Roger is back to running the show among his family group at a Florida sanctuary",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-21T20:11:54+00:00",
+        "published_display": "12月22日 03:11",
+        "url": "https://www.smithsonianmag.com/smart-news/meet-roger-a-35-year-old-chimpanzee-who-just-made-history-after-becoming-the-first-of-his-species-to-receive-a-pacemaker-180990092",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "7d38c44b4705",
+        "title": "The Clovis may have overlapped with another ice age group in Wyoming 12,900 years ago, controversial study claims",
+        "summary": "Two groups of ice age hunters in Wyoming — from cultures once thought to be separated by hundreds of years — may have overlapped at the same time and place, according to the discovery of spearpoints at the same site, a new study claims. The discovery could overturn an almost century-old archaeological timeline — but some researchers who weren't involved in the work are skeptical. For a century, archaeologists…",
+        "source": "Live Science",
+        "published": "2026-12-21T19:30:43+00:00",
+        "published_display": "12月22日 02:30",
+        "url": "https://www.livescience.com/archaeology/americas/the-clovis-may-have-overlapped-with-another-ice-age-group-in-wyoming-12-900-years-ago-controversial-study-claims",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "6db219b9bfe7",
+        "title": "Meet the Rottweiler of Raptor Dinosaurs: a Stocky, Canadian Cousin of Velociraptor That Sported a Thick, Short Snout",
+        "summary": "Newly discovered fossils reveal additional details about Atrociraptor marshalli, a carnivore about as big as a medium-size dog that lived in what's now Alberta roughly 70 million years ago",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-21T16:35:33+00:00",
+        "published_display": "12月21日 23:35",
+        "url": "https://www.smithsonianmag.com/smart-news/meet-the-rottweiler-of-raptor-dinosaurs-a-stocky-canadian-cousin-of-velociraptor-that-sported-a-thick-short-snout-180990085",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "c47848a82e4c",
+        "title": "Did the Vikings Make It All the Way to Cuba? A Possible Shipwreck Could Reveal a Lost Chapter of History",
+        "summary": "Archaeologists have known about the wreck since the 1950s, but the Cuban Revolution and the country's current fuel shortage have stalled excavations",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-21T15:23:54+00:00",
+        "published_display": "12月21日 22:23",
+        "url": "https://www.smithsonianmag.com/smart-news/did-the-vikings-make-it-all-the-way-to-cuba-a-possible-shipwreck-could-reveal-a-lost-chapter-of-history-180990089",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "d117a04594e2",
+        "title": "Ursids 2026: How to see Christmas 'shooting stars' on the longest night of the year",
+        "summary": "The Geminids may be December's most prolific meteor shower, but they're not the last. That distinction belongs to the Ursids, which will peak overnight Monday (Dec. 21-22), bringing a chance to see \"shooting stars\" on the longest night of the year in the Northern Hemisphere.",
+        "source": "Live Science",
+        "published": "2026-12-20T12:00:00+00:00",
+        "published_display": "12月20日 19:00",
+        "url": "https://www.livescience.com/space/meteoroids/ursid-meteor-shower-2026-when-to-see-christmas-shooting-stars-as-the-moon-meets-the-seven-sisters",
+        "category": "curiosity",
+        "priority": 4
+      }
+    ]
+  },
+  "history": [
+    "2026-12-22",
+    "2026-12-21",
+    "2026-12-20",
+    "2026-12-19",
+    "2026-12-18",
+    "2026-12-17",
+    "2026-12-16"
+  ],
+  "source_failures": []
+}
