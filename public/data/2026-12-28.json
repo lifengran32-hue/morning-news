@@ -1,0 +1,536 @@
+{
+  "date": "2026-12-28",
+  "date_display": "2026年12月28日 · 星期一",
+  "updated": "2026-12-28T09:28:16.768398+07:00",
+  "updated_display": "09:28",
+  "sections": {
+    "international": [
+      {
+        "id": "56bcb54e01da",
+        "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+        "summary": "The world's second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
+        "source": "Al Jazeera",
+        "published": "2026-12-28T02:04:35+00:00",
+        "published_display": "12月28日 09:04",
+        "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "c86ede704bdf",
+        "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+        "summary": "Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns.",
+        "source": "Al Jazeera",
+        "published": "2026-12-28T02:00:39+00:00",
+        "published_display": "12月28日 09:00",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "b7c9c1c2128f",
+        "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+        "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. It comes as Beyond the Valley, a major music festival in…",
+        "source": "The Guardian",
+        "published": "2026-12-28T02:00:06+00:00",
+        "published_display": "12月28日 09:00",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "62a2a8640f1d",
+        "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+        "summary": "Source of explosions in Hezbollah stronghold unclear as Lebanese and Israeli security sources offer conflicting reports.",
+        "source": "Al Jazeera",
+        "published": "2026-12-28T01:52:16+00:00",
+        "published_display": "12月28日 08:52",
+        "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "94daf26f6769",
+        "title": "Third Christmas stampede in Nigeria kills 12",
+        "summary": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
+        "source": "Al Jazeera",
+        "published": "2026-12-28T01:29:16+00:00",
+        "published_display": "12月28日 08:29",
+        "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "b4276cd596d3",
+        "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
+        "summary": "New airline’s first plane arrives as it makes pitch of putting ‘fun’ back in air travel – but it needs regulatory approval The next challenger to Australia’s domestic airline duopoly has entered the gauntlet, with VietJet Australia’s first plane landing in the country on Christmas Eve and a second due to arrive in January. The new airline, backed by Vietnamese carrier VietJet Air, is hoping to pass regulatory…",
+        "source": "The Guardian",
+        "published": "2026-12-28T01:18:43+00:00",
+        "published_display": "12月28日 08:18",
+        "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "0acab085b340",
+        "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+        "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+        "source": "BBC News",
+        "published": "2026-12-28T01:13:42+00:00",
+        "published_display": "12月28日 08:13",
+        "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+        "category": "international",
+        "priority": 5
+      },
+      {
+        "id": "c029070d1d14",
+        "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+        "summary": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
+        "source": "Al Jazeera",
+        "published": "2026-12-28T00:52:59+00:00",
+        "published_display": "12月28日 07:52",
+        "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "d35ddd442c2e",
+        "title": "After France, who will shape the Sahel?",
+        "summary": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
+        "source": "Al Jazeera",
+        "published": "2026-12-28T00:33:07+00:00",
+        "published_display": "12月28日 07:33",
+        "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "af53d24f441a",
+        "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+        "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+        "source": "Al Jazeera",
+        "published": "2026-12-28T00:17:14+00:00",
+        "published_display": "12月28日 07:17",
+        "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      }
+    ],
+    "finance": [
+      {
+        "id": "b7d03229b0b6",
+        "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+        "summary": "One of the longest winning streaks in global equities needs a late rescue to survive, as Indian equities falter in their push to wipe out annual losses.",
+        "source": "Bloomberg",
+        "published": "2026-12-28T01:30:00+00:00",
+        "published_display": "12月28日 08:30",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "de5ab5422150",
+        "title": "You don't need a receipt - your rights to return Christmas presents",
+        "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+        "source": "BBC Business",
+        "published": "2026-12-28T00:45:30+00:00",
+        "published_display": "12月28日 07:45",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "8ac5270a1db9",
+        "title": "Japan’s Education Minister Quits Over Fundraising Scandal",
+        "summary": "Japan’s education minister resigned as Prime Minister Sanae Takaichi sought to deflect further fallout from a scandal over his fundraising parties, which had delayed her legislative agenda.",
+        "source": "Bloomberg",
+        "published": "2026-12-28T00:41:46+00:00",
+        "published_display": "12月28日 07:41",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "7650b5a1d487",
+        "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
+        "summary": "Gold edged lower at the start of a holiday-shortened week as investors tracked renewed clashes in the Middle East.",
+        "source": "Bloomberg",
+        "published": "2026-12-28T00:06:55+00:00",
+        "published_display": "12月28日 07:06",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "675b678a0bf3",
+        "title": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
+        "summary": "A relatively minor player in the Japan equity deals space is set to become the nation’s second-biggest underwriter of initial public offerings for 2026, beating Wall Street heavyweights like Goldman Sachs Group Inc. and Morgan Stanley, after a tough year for large deals.",
+        "source": "Bloomberg",
+        "published": "2026-12-27T23:27:04+00:00",
+        "published_display": "12月28日 06:27",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "2ca9f6666fcf",
+        "title": "Latest Oil Market News and Analysis for Dec. 28",
+        "summary": "Oil fell as the US-Iran war entered its 11th month, with President Donald Trump saying he was focused on the economic impact of the conflict against the Islamic Republic even as tanker attacks continued.",
+        "source": "Bloomberg",
+        "published": "2026-12-27T23:05:58+00:00",
+        "published_display": "12月28日 06:05",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "ab7123b6d451",
+        "title": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
+        "summary": "Malaysia is heading into another week of political uncertainty as a breakdown in relations between Prime Minister Anwar Ibrahim and one-time ally Ahmad Zahid Hamidi strains the ruling coalition, with a push to bring forward national elections adding to the pressure.",
+        "source": "Bloomberg",
+        "published": "2026-12-27T23:00:00+00:00",
+        "published_display": "12月28日 06:00",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "f632f58e1b73",
+        "title": "Bangladesh Calls in Army as Violence Flares, Hasina Vows Return",
+        "summary": "Bangladesh ordered troops into the border district of Jashore amid mounting unrest as the party of ousted leader Sheikh Hasina said she will return from exile in India.",
+        "source": "Bloomberg",
+        "published": "2026-12-27T22:59:02+00:00",
+        "published_display": "12月28日 05:59",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "c20741431472",
+        "title": "Asian Stocks, Nasdaq Futures Drop on Chip Concerns: Markets Wrap",
+        "summary": "Asian shares slipped alongside US equity-index futures as concerns over chip-export restrictions damped sentiment at the start of the year’s final trading week. Treasuries rose and crude oil declined.",
+        "source": "Bloomberg",
+        "published": "2026-12-27T22:04:48+00:00",
+        "published_display": "12月28日 05:04",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "354838d7e6a6",
+        "title": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
+        "summary": "The story of a tumultuous year in global markets, from record-breaking IPOs and the capitulation of longtime Treasury bulls to a soldier’s prediction-market windfall.",
+        "source": "Bloomberg",
+        "published": "2026-12-27T21:00:27+00:00",
+        "published_display": "12月28日 04:00",
+        "url": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
+        "category": "finance",
+        "priority": 5
+      }
+    ],
+    "technology": [
+      {
+        "id": "f8f1d025ebc6",
+        "title": "Indian courts have more than 50 million pending cases - can AI help?",
+        "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+        "source": "BBC Technology",
+        "published": "2026-12-28T00:20:31+00:00",
+        "published_display": "12月28日 07:20",
+        "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+        "category": "technology",
+        "priority": 5
+      },
+      {
+        "id": "d8e8d9067c21",
+        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+        "source": "TechCrunch",
+        "published": "2026-12-27T22:15:00+00:00",
+        "published_display": "12月28日 05:15",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "0104056583cb",
+        "title": "Tired of doomscrolling? Try these apps instead",
+        "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+        "source": "TechCrunch",
+        "published": "2026-12-27T22:00:00+00:00",
+        "published_display": "12月28日 05:00",
+        "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "db561d06039e",
+        "title": "Elizabeth Holmes has a new legal team",
+        "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+        "source": "TechCrunch",
+        "published": "2026-12-27T20:46:37+00:00",
+        "published_display": "12月28日 03:46",
+        "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "ee7dbe586347",
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "source": "TechCrunch",
+        "published": "2026-12-27T19:32:22+00:00",
+        "published_display": "12月28日 02:32",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "fd570beb6c83",
+        "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+        "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+        "source": "TechCrunch",
+        "published": "2026-12-27T17:18:49+00:00",
+        "published_display": "12月28日 00:18",
+        "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "1048b4170192",
+        "title": "Asia-Pacific ends 2026 on high cyber alert",
+        "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+        "source": "TechCrunch",
+        "published": "2026-12-27T17:00:00+00:00",
+        "published_display": "12月28日 00:00",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "0e3736fdd86d",
+        "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "source": "TechCrunch",
+        "published": "2026-12-27T16:00:00+00:00",
+        "published_display": "12月27日 23:00",
+        "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "0047e2b1f909",
+        "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "source": "TechCrunch",
+        "published": "2026-12-27T15:00:00+00:00",
+        "published_display": "12月27日 22:00",
+        "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "91b43cc492d4",
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+        "source": "TechCrunch",
+        "published": "2026-12-26T21:30:32+00:00",
+        "published_display": "12月27日 04:30",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+        "category": "technology",
+        "priority": 3
+      }
+    ],
+    "domestic": [
+      {
+        "id": "debc19d66f3b",
+        "title": "A股周一开盘：超4000只个股飘绿，三大指数集体低开",
+        "summary": "；通信设备、房地产、半导体下跌；油气、银行上涨",
+        "source": "中国新闻网·财经",
+        "published": "2026-12-28T02:18:40+00:00",
+        "published_display": "12月28日 09:18",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755802.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "121594500409",
+        "title": "人工智能法草案提请全国人大常委会会议初次审议",
+        "summary": "《中华人民共和国人工智能法(草案)》12月28日提请十四届全国人大常委会第二十六次会议初次审议。",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-28T02:17:54+00:00",
+        "published_display": "12月28日 09:17",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755805.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "cad7a11920ee",
+        "title": "从“和平方舟”到“吉祥方舟”，跨越16年的重逢",
+        "summary": "近日，正在肯尼亚访问的中国海军“吉祥方舟”号医院船迎来了一些老朋友。",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-28T02:15:09+00:00",
+        "published_display": "12月28日 09:15",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755775.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "907894289ec0",
+        "title": "凝聚多边共识，携手应对全球性挑战",
+        "summary": "(国际论坛)",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-28T02:11:47+00:00",
+        "published_display": "12月28日 09:11",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755789.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "46c0b9adf907",
+        "title": "第一观察｜总书记的2026，一瞬一帧的印记",
+        "summary": "2026，“十五五”开局起步，我们踏上强国建设、民族复兴的关键一程，心有豪迈，勇毅前行。",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-28T02:11:43+00:00",
+        "published_display": "12月28日 09:11",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755768.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "c167886ffe5e",
+        "title": "银行业监督管理法修订草案三审 完善运用人工智能技术开展监管的规定",
+        "summary": "中新网北京12月28日电 (记者 谢雁冰 周昕)银行业监督管理法修订草案28日提请十四届全国人大常委会会议三次审议。修订草案三审稿完善运用人工智能技术开展银行业监督管理的规定。",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-28T02:11:33+00:00",
+        "published_display": "12月28日 09:11",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755799.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "a2d651e999b2",
+        "title": "中国三峡集团原总经理助理柳地接受审查调查",
+        "summary": "中新网12月28日电 据中央纪委国家监委驻中国三峡集团纪检监察组、湖北省纪委监委消息：中国三峡集团原总经理助理柳地涉嫌严重违纪违法，目前正接受中央纪委国家监委驻中国三峡集团纪检监察组纪律审查和湖北省荆门市监委监察调查。",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-28T02:11:23+00:00",
+        "published_display": "12月28日 09:11",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755797.shtml",
+        "category": "domestic",
+        "priority": 5
+      }
+    ],
+    "other": [
+      {
+        "id": "c1affd856d14",
+        "title": "US northeast braces for another powerful winter storm",
+        "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+        "source": "BBC Science",
+        "published": "2026-12-27T22:04:40+00:00",
+        "published_display": "12月28日 05:04",
+        "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "5cabb6949a25",
+        "title": "The sky's the limit - what can you do with a school that cost £1?",
+        "summary": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
+        "source": "BBC Science",
+        "published": "2026-12-27T09:22:35+00:00",
+        "published_display": "12月27日 16:22",
+        "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "11ac85559d72",
+        "title": "New Manx scheme could pay landowners to help nature",
+        "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
+        "source": "BBC Science",
+        "published": "2026-12-27T07:17:44+00:00",
+        "published_display": "12月27日 14:17",
+        "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "543e72874f51",
+        "title": "Beavers and their baby create new wetland habitat",
+        "summary": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
+        "source": "BBC Science",
+        "published": "2026-12-27T07:14:48+00:00",
+        "published_display": "12月27日 14:14",
+        "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "9120a4bf6acc",
+        "title": "Rise in rare bird sightings part of climate change",
+        "summary": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
+        "source": "BBC Science",
+        "published": "2026-12-27T07:08:19+00:00",
+        "published_display": "12月27日 14:08",
+        "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      }
+    ],
+    "curiosity": [
+      {
+        "id": "9869a62a141f",
+        "title": "A 'rectal explosion,' an eel in a man's colon, and disembodied voices predicting brain tumors: The strangest medical cases we covered in 2026",
+        "summary": "The medical literature is brimming with perplexing case reports that highlight puzzling symptoms and unexpected diagnoses. Each week at Live Science, our Diagnostic Dilemma series spotlights one of these medical mysteries. Each case features a patient with a perplexing predicament and the physicians who must piece together clues about unfamiliar ailments and then strategize how to treat their patients.",
+        "source": "Live Science",
+        "published": "2026-12-27T18:00:00+00:00",
+        "published_display": "12月28日 01:00",
+        "url": "https://www.livescience.com/health/a-rectal-explosion-an-eel-in-a-mans-colon-and-disembodied-voices-predicting-brain-tumors-the-strangest-medical-cases-we-covered-in-2026",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "96f4dc5dcc52",
+        "title": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress",
+        "summary": "Every Monday, Live Science brings you one astonishing artifact from around the world, with detailed information about when it was made, which culture made it, and what archaeologists think it was used for. In 2026, we introduced you to artifacts that were made more than 45,000 years ago and as recently as 100 years ago. We showcased artifacts from Europe, the Middle East, Africa, Asia, the Pacific Islands and the…",
+        "source": "Live Science",
+        "published": "2026-12-27T16:05:00+00:00",
+        "published_display": "12月27日 23:05",
+        "url": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "24ac0e915c87",
+        "title": "Is this our earliest known human relative?",
+        "summary": "A 7 million-year-old fossil may hold new clues to one of the biggest questions in human evolution: When did our ancestors start walking upright ? Researchers studying Sahelanthropus tchadensis, an ancient ape that lived in what is now Chad, have identified a small bump on its thigh bone that they say could indicate it walked on two legs. The finding adds to evidence that the species may have been among the…",
+        "source": "Live Science",
+        "published": "2026-12-27T15:00:00+00:00",
+        "published_display": "12月27日 22:00",
+        "url": "https://www.livescience.com/archaeology/human-evolution/is-this-our-earliest-known-human-relative",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "7191e854318a",
+        "title": "What does 'Wallace Line' mean?",
+        "summary": "Science word of the day: Wallace Line Pronunciation: WAH'-liss line What it means: The Wallace Line is an imaginary line that runs between the Indonesian islands of Bali and Lombok and then continues northward between Borneo and Sulawesi. Drawn by 19th-century naturalist Alfred Russel Wallace, the line splits the Asian-origin animals of the western islands from the Australian-origin animals of the eastern…",
+        "source": "Live Science",
+        "published": "2026-12-27T14:00:00+00:00",
+        "published_display": "12月27日 21:00",
+        "url": "https://www.livescience.com/planet-earth/science-word-of-the-day-wallace-line",
+        "category": "curiosity",
+        "priority": 4
+      }
+    ]
+  },
+  "history": [
+    "2026-12-28",
+    "2026-12-27",
+    "2026-12-26",
+    "2026-12-25",
+    "2026-12-24",
+    "2026-12-23",
+    "2026-12-22"
+  ],
+  "source_failures": []
+}
