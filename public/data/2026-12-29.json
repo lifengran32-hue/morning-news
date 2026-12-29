@@ -1,0 +1,536 @@
+{
+  "date": "2026-12-29",
+  "date_display": "2026年12月29日 · 星期二",
+  "updated": "2026-12-29T11:28:25.460954+07:00",
+  "updated_display": "11:28",
+  "sections": {
+    "international": [
+      {
+        "id": "206b8fc0d6e0",
+        "title": "Temperatures soar past 40C as Victoria and SA face catastrophic fire conditions ahead of cool change",
+        "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Temperatures have climbed above 40C, with damaging winds over 100km/h, as Victoria and South Australia face catastrophic fire conditions. The Bureau of Meteorology issued severe weather warnings for both states on Tuesday as strong and gusty…",
+        "source": "The Guardian",
+        "published": "2026-12-29T04:09:26+00:00",
+        "published_display": "12月29日 11:09",
+        "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "040a6fa835fd",
+        "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+        "summary": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
+        "source": "Al Jazeera",
+        "published": "2026-12-29T03:57:13+00:00",
+        "published_display": "12月29日 10:57",
+        "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "94bfa5627358",
+        "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+        "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witnesses have described the moment an out-of-control jetski ploughed into swimmers, killing a man and teenager, as feeling like a war zone. A 66-year-old Dallas man, Walid Akoumi, and a 16-year-old girl from Melton West, who is yet to be…",
+        "source": "The Guardian",
+        "published": "2026-12-29T03:55:55+00:00",
+        "published_display": "12月29日 10:55",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "001932d87db1",
+        "title": "At least three killed as powerful storm batters US east coast",
+        "summary": "Three people died when trees fell amid the storm, which also disrupted travel and knocked out power to hundreds of thousands of homes and businesses At least three people were killed on Monday in a powerful storm that hit the eastern seaboard, knocking down trees and power lines and pummeling the region with heavy snow, rain and winds that disrupted travel after the Christmas holiday. Two people were killed by a…",
+        "source": "The Guardian",
+        "published": "2026-12-29T03:38:53+00:00",
+        "published_display": "12月29日 10:38",
+        "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "249392dfe4d1",
+        "title": "At least two dead, several missing in western Germany building collapse",
+        "summary": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.",
+        "source": "Al Jazeera",
+        "published": "2026-12-29T03:20:50+00:00",
+        "published_display": "12月29日 10:20",
+        "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "4a29f4e016f5",
+        "title": "Why has the US struck Cuba and what do we know so far?",
+        "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+        "source": "BBC News",
+        "published": "2026-12-29T02:58:07+00:00",
+        "published_display": "12月29日 09:58",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+        "category": "international",
+        "priority": 5
+      },
+      {
+        "id": "30e452d2cb3f",
+        "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+        "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the state’s south. NSW police said they were called to a home in Cooma at about 6.30pm on Sunday for a welfare check.",
+        "source": "The Guardian",
+        "published": "2026-12-29T02:40:24+00:00",
+        "published_display": "12月29日 09:40",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "71c09a7bdde3",
+        "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+        "summary": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
+        "source": "Al Jazeera",
+        "published": "2026-12-29T02:30:44+00:00",
+        "published_display": "12月29日 09:30",
+        "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "e59c5846d146",
+        "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+        "summary": "UN chief warns of 'devastating consequences' if Sudan, Ethiopia and regional powers fail to end hostilities.",
+        "source": "Al Jazeera",
+        "published": "2026-12-29T02:11:39+00:00",
+        "published_display": "12月29日 09:11",
+        "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "a1b2aafd2644",
+        "title": "What does the US stand to gain from attacking Cuba?",
+        "summary": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
+        "source": "Al Jazeera",
+        "published": "2026-12-29T01:54:56+00:00",
+        "published_display": "12月29日 08:54",
+        "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      }
+    ],
+    "finance": [
+      {
+        "id": "77438f9b13b8",
+        "title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
+        "summary": "Treasuries declined across the curve as the US attack on Cuba added to concerns over America’s fiscal health and inflation.",
+        "source": "Bloomberg",
+        "published": "2026-12-29T03:58:23+00:00",
+        "published_display": "12月29日 10:58",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "052eb9352442",
+        "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
+        "summary": "Indian sugar millers and refiners are increasingly turning to imports after a drop in global prices, as concerns mount over the outlook for the domestic crop.",
+        "source": "Bloomberg",
+        "published": "2026-12-29T03:29:04+00:00",
+        "published_display": "12月29日 10:29",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "238b0932a2a1",
+        "title": "Soybeans Edge up on Strong US Exports and Brazil Weather Woes",
+        "summary": "Soybeans edged higher in Chicago, as strong US export inspections and unstable weather in top competitor Brazil supported prices.",
+        "source": "Bloomberg",
+        "published": "2026-12-29T03:19:56+00:00",
+        "published_display": "12月29日 10:19",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-edge-up-on-strong-us-exports-and-brazil-weather-woes",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "d4f30d5bc132",
+        "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
+        "summary": "Aluminum slumped alongside other industrial metals as trading resumed in London after the Christmas break, with US military strikes on Cuba adding to investor caution.",
+        "source": "Bloomberg",
+        "published": "2026-12-29T02:46:48+00:00",
+        "published_display": "12月29日 09:46",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "0247ea01c064",
+        "title": "Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering",
+        "summary": "Hong Kong railway operator MTR Corp. is considering seeking about 15 billion yuan ($2.2 billion) in what would be its first sale of panda bonds, according to people familiar with the matter, joining a growing list of offshore borrowers tapping China’s debt market for cheaper funding.",
+        "source": "Bloomberg",
+        "published": "2026-12-29T02:37:28+00:00",
+        "published_display": "12月29日 09:37",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "26ce30f7a25f",
+        "title": "Nifty Likely to be Sideways Till March, Emkay Says",
+        "summary": "Renewed weakness in the rupee could add to the pressure.",
+        "source": "Bloomberg",
+        "published": "2026-12-29T02:32:37+00:00",
+        "published_display": "12月29日 09:32",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-29/nifty-likely-to-be-sideways-till-march-emkay-says",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "847469a58ccd",
+        "title": "Strategists Downplay Intervention Threat Despite Yen Weakness",
+        "summary": "Japanese authorities will likely wait for the yen to weaken further before stepping in to support it, according to strategists, even after Monday’s slide brought the currency close to levels that prompted intervention by Japan and the US over the summer.",
+        "source": "Bloomberg",
+        "published": "2026-12-29T02:14:44+00:00",
+        "published_display": "12月29日 09:14",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "4d434954fd42",
+        "title": "Gold Rises on Weaker Dollar as Traders Look Past Cuba Strikes",
+        "summary": "Gold rose modestly as the dollar slipped, with traders expecting limited near-term repercussions from US military strikes on Cuba.",
+        "source": "Bloomberg",
+        "published": "2026-12-29T00:07:45+00:00",
+        "published_display": "12月29日 07:07",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "429fa7e5b920",
+        "title": "Latest Oil Market News and Analysis for Dec. 29",
+        "summary": "Oil gained as US-Iran diplomacy remained deadlocked against a backdrop of sustained attacks on shipping in the Middle East.",
+        "source": "Bloomberg",
+        "published": "2026-12-28T23:08:52+00:00",
+        "published_display": "12月29日 06:08",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "0d60d18baade",
+        "title": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
+        "summary": "Asian equities rose along with Nasdaq futures as investors looked past concerns over US chip-export restrictions and geopolitical tensions surrounding the airstrikes on Cuba. Treasuries and the dollar declined.",
+        "source": "Bloomberg",
+        "published": "2026-12-28T22:17:00+00:00",
+        "published_display": "12月29日 05:17",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
+        "category": "finance",
+        "priority": 5
+      }
+    ],
+    "technology": [
+      {
+        "id": "7b5397fcf82c",
+        "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+        "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+        "source": "BBC Technology",
+        "published": "2026-12-29T01:44:59+00:00",
+        "published_display": "12月29日 08:44",
+        "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+        "category": "technology",
+        "priority": 5
+      },
+      {
+        "id": "c9f18b4d6afc",
+        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+        "source": "TechCrunch",
+        "published": "2026-12-28T22:30:28+00:00",
+        "published_display": "12月29日 05:30",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "0b23b08d87a7",
+        "title": "Can a word-guessing game keep AI under control?",
+        "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+        "source": "TechCrunch",
+        "published": "2026-12-28T21:27:00+00:00",
+        "published_display": "12月29日 04:27",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "11de2e3373d6",
+        "title": "Megaspeed now faces criminal charges in Singapore",
+        "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+        "source": "TechCrunch",
+        "published": "2026-12-28T21:24:37+00:00",
+        "published_display": "12月29日 04:24",
+        "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "1d959f648758",
+        "title": "Trump's attempts to prop up coal aren't working",
+        "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+        "source": "Ars Technica",
+        "published": "2026-12-28T21:06:04+00:00",
+        "published_display": "12月29日 04:06",
+        "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "85c63f7564c7",
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+        "source": "TechCrunch",
+        "published": "2026-12-28T20:33:01+00:00",
+        "published_display": "12月29日 03:33",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "a981bff7cb6f",
+        "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+        "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+        "source": "TechCrunch",
+        "published": "2026-12-28T19:41:10+00:00",
+        "published_display": "12月29日 02:41",
+        "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "8ae15274167e",
+        "title": "Scientists turned fish cells into lasers",
+        "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
+        "source": "Ars Technica",
+        "published": "2026-12-28T19:35:02+00:00",
+        "published_display": "12月29日 02:35",
+        "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "ea6dd515f7ad",
+        "title": "How Hinge is courting an AI-wary Gen Z",
+        "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+        "source": "TechCrunch",
+        "published": "2026-12-28T19:08:14+00:00",
+        "published_display": "12月29日 02:08",
+        "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "4eabfcf56cba",
+        "title": "Why zombie-ant corpses linger longer",
+        "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+        "source": "Ars Technica",
+        "published": "2026-12-28T17:05:07+00:00",
+        "published_display": "12月29日 00:05",
+        "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer",
+        "category": "technology",
+        "priority": 4
+      }
+    ],
+    "domestic": [
+      {
+        "id": "a4491663433f",
+        "title": "已建成约2.6万公里 环疆通海“黄金大外环”建设进度条刷新→",
+        "summary": "记者从交通运输部了解到，“十五五”时期，我国将全面贯通沿边国道G219、G331和沿海国道G228三条陆路骨干通道，形成贯通国家沿边沿海的“黄金大外环”。截至目前，“黄金大外环”已建成约2.6万公里，剩余待贯通路段不到1000公里。",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-29T04:22:52+00:00",
+        "published_display": "12月29日 11:22",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756499.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "9d0cc632d58a",
+        "title": "从出海追光到太空造星：浙商书写全球化新叙事",
+        "summary": "中新网杭州12月29日电 (奚金燕)全球最好的太阳能资源，大量集中在非洲。这片赤道横贯的大陆，年均日照超过3000小时，阳光几乎是取之不尽的馈赠。然而，资源富集与能源基础设施短缺长期并存，恰恰为嗅觉敏锐的追光者留出了巨大的想象空间。",
+        "source": "中国新闻网·财经",
+        "published": "2026-12-29T04:18:32+00:00",
+        "published_display": "12月29日 11:18",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756493.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "f61f476ddebb",
+        "title": "打造关中东部公铁联运核心枢纽 陕西渭南国际现代物流港项目开工",
+        "summary": "中新网陕西渭南12月29日电 (杨英琦 郭艳 任振东)渭南国际现代物流港项目27日在陕西省渭南市高新区开工。该项目总投资约63亿元人民币，是《西安铁路枢纽规划(2016—2030年)》货运系统布局的重要组成部分、西渭融合重点合作项目，也是中欧班列西安集结中心疏解承接载体。",
+        "source": "中国新闻网·财经",
+        "published": "2026-12-29T04:11:24+00:00",
+        "published_display": "12月29日 11:11",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756489.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "3997736d2c28",
+        "title": "AI影视的分发与传播生态：好内容如何“被看见”",
+        "summary": "中新网杭州12月29日电 (张斌)“工具出海比内容出海更具基础设施属性。”28日，裕橙传媒AI总监、PiscesTribe创作平台创始人李春晨在杭州举行的“中国故事”AI影创产业高峰对话上说。",
+        "source": "中国新闻网·财经",
+        "published": "2026-12-29T04:10:44+00:00",
+        "published_display": "12月29日 11:10",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756491.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "6e1a72de9b74",
+        "title": "“大陆是最好的出口市场”——走访台湾台东果农",
+        "summary": "新华社台北12月28日电#8195;题：“大陆是最好的出口市场”——走访台湾台东果农",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-29T04:02:21+00:00",
+        "published_display": "12月29日 11:02",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756419.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "780cdcda0afe",
+        "title": "中国贸促会：11月份累计签发各类证书同比增长9.35%",
+        "summary": "在今天举行的中国贸促会月度发布会上，中国贸促会还对外公布了今年11月份全国贸促系统签发原产地证书、商事证明书等各类证书的情况。",
+        "source": "中国新闻网·财经",
+        "published": "2026-12-29T03:58:37+00:00",
+        "published_display": "12月29日 10:58",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756488.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "26032b22f365",
+        "title": "天津积分落户新规发布 2027年1月1日起施行",
+        "summary": "近日，天津市人民政府印发《天津市积分落户管理办法》，明确积分落户申请条件、办理流程等事项。办法自2027年1月1日起施行，有效期5年。",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-29T03:50:04+00:00",
+        "published_display": "12月29日 10:50",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756485.shtml",
+        "category": "domestic",
+        "priority": 5
+      }
+    ],
+    "other": [
+      {
+        "id": "ca82676ef84f",
+        "title": "Starry stories to steer by | Letter",
+        "summary": "Dr Aaron Adair writes that we read them best when we ask what their authors were trying to tell us Your editorial on the star of Bethlehem ( 23 December ) is a generous reading of my study, and I’m glad to see Virgil and Matthew in the same paragraph. One clarification: AI did not work out where the star could or could not go. It helped me write computer code, which I checked; the orbits follow the same mechanics…",
+        "source": "The Guardian Science",
+        "published": "2026-12-28T17:03:45+00:00",
+        "published_display": "12月29日 00:03",
+        "url": "https://www.theguardian.com/science/2026/dec/28/starry-stories-to-steer-by",
+        "category": "other",
+        "priority": 3
+      },
+      {
+        "id": "c51a9e4cc1bd",
+        "title": "'Fireball' meteor shower to end the year and start 2027",
+        "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+        "source": "BBC Science",
+        "published": "2026-12-28T14:16:14+00:00",
+        "published_display": "12月28日 21:16",
+        "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "a671312055e4",
+        "title": "Weight-loss drugs could slow ageing process, say scientists",
+        "summary": "Studies in animals show GLP-1s have effect on life expectancy independent of their ability to cut body mass Weight-loss drugs have revolutionised health, from type 2 diabetes to obesity and cardiovascular disease. Now researchers say they could influence a fundamental life process: ageing. Medications that mimic GLP-1 and other gut hormones in the body, including Mounjaro, Wegovy and Ozempic, are used in nearly…",
+        "source": "The Guardian Science",
+        "published": "2026-12-28T11:00:18+00:00",
+        "published_display": "12月28日 18:00",
+        "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+        "category": "other",
+        "priority": 3
+      },
+      {
+        "id": "c1affd856d14",
+        "title": "US northeast braces for another powerful winter storm",
+        "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+        "source": "BBC Science",
+        "published": "2026-12-27T22:04:40+00:00",
+        "published_display": "12月28日 05:04",
+        "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "5cabb6949a25",
+        "title": "The sky's the limit - what can you do with a school that cost £1?",
+        "summary": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
+        "source": "BBC Science",
+        "published": "2026-12-27T09:22:35+00:00",
+        "published_display": "12月27日 16:22",
+        "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      }
+    ],
+    "curiosity": [
+      {
+        "id": "33de17762815",
+        "title": "Evolution keeps returning to a simple leaf shape — but it's not why you think",
+        "summary": "Plant evolution over the last 150 million has favored simple leaf shapes — but it's not necessarily because of natural selection, new research finds. Instead, plant species may acquire complex leaf shapes, the study suggests, then revert back to simpler structures over time because it's easier to make, a phenomenon known as developmental bias.In the research, published Nov. 24 in the journal eLife , researchers…",
+        "source": "Live Science",
+        "published": "2026-12-28T18:00:00+00:00",
+        "published_display": "12月29日 01:00",
+        "url": "https://www.livescience.com/planet-earth/plants/evolution-keeps-returning-to-a-simple-leaf-shape-but-its-not-why-you-think",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "3bda9f623eda",
+        "title": "These are some of the world's best wildlife photos from 2026",
+        "summary": "From reproductive behaviors captured on camera for the first time to surreal images that look like they belong in our favorite films, this year's winners of the Wildlife Photographer of the Year competition (hosted by the Natural History Museum in London) tell Live Science the stories behind the shots. Want to see more videos from Live Science? If you liked what you watched, there are plenty more Live Science…",
+        "source": "Live Science",
+        "published": "2026-12-28T15:00:00+00:00",
+        "published_display": "12月28日 22:00",
+        "url": "https://www.livescience.com/animals/these-are-some-of-the-worlds-best-wildlife-photos-from-2026",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "11570bf432e7",
+        "title": "What does 'Sagittarius A*' mean?",
+        "summary": "Science word of the day: Sagittarius A* Pronunciation: saj-uh-TEHR'-ee-uhs AY'-star What it means: Meet Sagittarius A*: the black hole at the center of the Milky Way. This supermassive black hole is about 26,000 light-years from Earth and 4.2 million times more massive than the sun . Nevertheless, it is stable, even sleepy, only rarely pulling in dust and gas.",
+        "source": "Live Science",
+        "published": "2026-12-28T14:00:00+00:00",
+        "published_display": "12月28日 21:00",
+        "url": "https://www.livescience.com/space/science-word-of-the-day-sagittarius-a",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "e379a388dbd7",
+        "title": "The Arctic's 'Ice Silk Road' promises shorter global shipping routes — but at what cost to the planet?",
+        "summary": "With the closure of the Strait of Hormuz nearly six months ago and Houthi attacks on commercial vessels in the Red Sea and the Gulf of Aden close to three years ago, shipping in the Middle East remains a challenge. For Li Xiaobin, chief operating officer of the Chinese shipping company Sea Legend, such geopolitical shocks highlight the benefits of alternative shipping routes that offer a safer and more stable…",
+        "source": "Live Science",
+        "published": "2026-12-28T12:00:00+00:00",
+        "published_display": "12月28日 19:00",
+        "url": "https://www.livescience.com/planet-earth/arctic/the-arctics-ice-silk-road-promises-shorter-global-shipping-routes-but-at-what-cost-to-the-planet",
+        "category": "curiosity",
+        "priority": 4
+      }
+    ]
+  },
+  "history": [
+    "2026-12-29",
+    "2026-12-28",
+    "2026-12-27",
+    "2026-12-26",
+    "2026-12-25",
+    "2026-12-24",
+    "2026-12-23"
+  ],
+  "source_failures": []
+}
