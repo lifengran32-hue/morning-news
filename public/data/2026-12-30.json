@@ -1,0 +1,580 @@
+{
+  "date": "2026-12-30",
+  "date_display": "2026年12月30日 · 星期三",
+  "updated": "2026-12-30T10:06:27.261679+07:00",
+  "updated_display": "10:06",
+  "sections": {
+    "international": [
+      {
+        "id": "478d159f6d7d",
+        "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+        "summary": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+        "source": "Al Jazeera",
+        "published": "2026-12-30T02:30:36+00:00",
+        "published_display": "12月30日 09:30",
+        "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "4bd7ddb8203d",
+        "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+        "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+        "source": "BBC News",
+        "published": "2026-12-30T02:28:36+00:00",
+        "published_display": "12月30日 09:28",
+        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+        "category": "international",
+        "priority": 5
+      },
+      {
+        "id": "4d0dfe98346c",
+        "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+        "summary": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+        "source": "Al Jazeera",
+        "published": "2026-12-30T02:19:40+00:00",
+        "published_display": "12月30日 09:19",
+        "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "7d0ec30e46aa",
+        "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+        "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+        "source": "BBC News",
+        "published": "2026-12-30T02:07:07+00:00",
+        "published_display": "12月30日 09:07",
+        "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+        "category": "international",
+        "priority": 5
+      },
+      {
+        "id": "7928b3009395",
+        "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+        "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+        "source": "BBC News",
+        "published": "2026-12-30T01:21:28+00:00",
+        "published_display": "12月30日 08:21",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+        "category": "international",
+        "priority": 5
+      },
+      {
+        "id": "fba7125b2db3",
+        "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+        "summary": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
+        "source": "Al Jazeera",
+        "published": "2026-12-30T01:13:25+00:00",
+        "published_display": "12月30日 08:13",
+        "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "53c412c644d9",
+        "title": "The end of the world? Why some experts are worried - and others aren't",
+        "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+        "source": "BBC News",
+        "published": "2026-12-30T01:03:49+00:00",
+        "published_display": "12月30日 08:03",
+        "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+        "category": "international",
+        "priority": 5
+      },
+      {
+        "id": "ee97f61262fe",
+        "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+        "summary": "Bureau of Meteorology records 35C at Sydney’s Observatory Hill weather station before 11am on Wednesday Get our breaking news email , free app or daily news podcast Temperatures are expected to soar past 40C in parts of New South Wales as firefighters prepare for high to extreme conditions, with no relief from “brutal” heat in western Sydney until later in the afternoon. It was hot in Sydney by mid-morning on…",
+        "source": "The Guardian",
+        "published": "2026-12-30T00:59:01+00:00",
+        "published_display": "12月30日 07:59",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "fc9e43dd714f",
+        "title": "Muslims in German town to lose prayer space after AfD resolution",
+        "summary": "Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease.",
+        "source": "Al Jazeera",
+        "published": "2026-12-30T00:56:56+00:00",
+        "published_display": "12月30日 07:56",
+        "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "e26d74fc19aa",
+        "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+        "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+        "source": "BBC News",
+        "published": "2026-12-30T00:47:02+00:00",
+        "published_display": "12月30日 07:47",
+        "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+        "category": "international",
+        "priority": 5
+      }
+    ],
+    "finance": [
+      {
+        "id": "7b91e58084be",
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+        "source": "BBC Business",
+        "published": "2026-12-30T03:05:57+00:00",
+        "published_display": "12月30日 10:05",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "a533ff95c871",
+        "title": "Pharma Leads India’s 2026 Winners as IT Takes a Hit",
+        "summary": "Reliance Industries is headed for its worst year since 2011, shedding more than 20%.",
+        "source": "Bloomberg",
+        "published": "2026-12-30T02:30:58+00:00",
+        "published_display": "12月30日 09:30",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-30/pharma-leads-india-s-2026-winners-as-it-takes-a-hit",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "647d8b7b6d2a",
+        "title": "India's biggest corporate feuds that went public in 2026",
+        "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+        "source": "BBC Business",
+        "published": "2026-12-30T01:40:10+00:00",
+        "published_display": "12月30日 08:40",
+        "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "109b5742ff54",
+        "title": "Modi’s Political Comeback Faces a Crucial Electoral Test in 2027",
+        "summary": "Indian Prime Minister Narendra Modi is entering 2027 with a political resurgence that seemed unlikely just a few months ago.",
+        "source": "Bloomberg",
+        "published": "2026-12-30T01:00:00+00:00",
+        "published_display": "12月30日 08:00",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/modi-s-political-comeback-faces-a-crucial-electoral-test-in-2027",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "9ca0edcb8af1",
+        "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
+        "summary": "The dollar is wrapping up its best year since 2024 and investors are positioned for more gains ahead on expectations of a hawkish Federal Reserve and strong economic growth.",
+        "source": "Bloomberg",
+        "published": "2026-12-29T23:57:14+00:00",
+        "published_display": "12月30日 06:57",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "4e17db8634f3",
+        "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+        "summary": "Gold held a decline, after concerns over the fiscal and inflationary impact of US airstrikes against Cuba pushed Treasury yields higher.",
+        "source": "Bloomberg",
+        "published": "2026-12-29T23:32:32+00:00",
+        "published_display": "12月30日 06:32",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "03ef585309ff",
+        "title": "Latest Oil Market News and Analysis for Dec. 30",
+        "summary": "Oil fell as traders looked past a spate of ship attacks in the Middle East and a report showed a substantial rise in US stockpiles.",
+        "source": "Bloomberg",
+        "published": "2026-12-29T23:13:09+00:00",
+        "published_display": "12月30日 06:13",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "f4f36ccff2fd",
+        "title": "Asian Stocks Mixed as 2026 Nears End, Bonds Steady: Markets Wrap",
+        "summary": "Asian equities were mixed on the final trading day of the year for many regional markets as the enthusiasm for the artificial intelligence trade that marked early 2026 gave way to uncertainty over potential curbs on the technology.",
+        "source": "Bloomberg",
+        "published": "2026-12-29T22:20:55+00:00",
+        "published_display": "12月30日 05:20",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "5f90de0ab789",
+        "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+        "summary": "A New York federal judge temporarily blocked trading of single-stock “perpetual” futures on Kalshi Inc., Coinbase Global Inc. and Kraken-owned Bitnomial.",
+        "source": "Bloomberg",
+        "published": "2026-12-29T17:58:09+00:00",
+        "published_display": "12月30日 00:58",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "e0f0c718833d",
+        "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
+        "summary": "The Treasury market this week has seen strong demand for bets on a rally in 10-year note futures using options that expire next month, including one on Tuesday for about $9.4 million.",
+        "source": "Bloomberg",
+        "published": "2026-12-29T17:42:24+00:00",
+        "published_display": "12月30日 00:42",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasury-options-see-heavy-buying-of-bullish-wagers-for-january",
+        "category": "finance",
+        "priority": 5
+      }
+    ],
+    "technology": [
+      {
+        "id": "674dbfc108e9",
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "source": "TechCrunch",
+        "published": "2026-12-30T00:02:26+00:00",
+        "published_display": "12月30日 07:02",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "9344b62c8f33",
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+        "source": "TechCrunch",
+        "published": "2026-12-29T23:23:56+00:00",
+        "published_display": "12月30日 06:23",
+        "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "756dfa12d639",
+        "title": "Politics overrules personal experience: partisanship and antidepressants",
+        "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+        "source": "Ars Technica",
+        "published": "2026-12-29T20:41:40+00:00",
+        "published_display": "12月30日 03:41",
+        "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "df35be5a595e",
+        "title": "Tech Life",
+        "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+        "source": "BBC Technology",
+        "published": "2026-12-29T20:30:00+00:00",
+        "published_display": "12月30日 03:30",
+        "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+        "category": "technology",
+        "priority": 5
+      },
+      {
+        "id": "3893ff1c073a",
+        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+        "source": "TechCrunch",
+        "published": "2026-12-29T20:15:00+00:00",
+        "published_display": "12月30日 03:15",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "78ed1d3014db",
+        "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+        "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+        "source": "TechCrunch",
+        "published": "2026-12-29T19:44:30+00:00",
+        "published_display": "12月30日 02:44",
+        "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "0c5099981d85",
+        "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+        "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+        "source": "Ars Technica",
+        "published": "2026-12-29T18:10:01+00:00",
+        "published_display": "12月30日 01:10",
+        "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "41573f55bd7d",
+        "title": "Why nuclear startups are supersizing their small modular reactors",
+        "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+        "source": "TechCrunch",
+        "published": "2026-12-29T16:17:00+00:00",
+        "published_display": "12月29日 23:17",
+        "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "55697b2014a8",
+        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+        "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+        "source": "TechCrunch",
+        "published": "2026-12-29T16:05:00+00:00",
+        "published_display": "12月29日 23:05",
+        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "d38cdd723587",
+        "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "source": "TechCrunch",
+        "published": "2026-12-29T16:00:00+00:00",
+        "published_display": "12月29日 23:00",
+        "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield",
+        "category": "technology",
+        "priority": 3
+      }
+    ],
+    "domestic": [
+      {
+        "id": "bf9b2da69440",
+        "title": "国台办回应武汉台南航线停飞10年后复航",
+        "summary": "中新网12月30日电 12月30日，国务院台办举行例行新闻发布会。有记者问，据报道，武汉至台南航线在停飞10年后于12月30日复航，请介绍有关情况。此外，元旦、春节和寒假等节日假期临近，大陆台胞台商关注返台机票。请问今年就寒假和春节的航班有什么安排？",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-30T02:58:40+00:00",
+        "published_display": "12月30日 09:58",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757080.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "ed32ad194b31",
+        "title": "国台办重申制度不同非两岸统一障碍",
+        "summary": "中新网12月30日电 12月30日，国务院台办举行例行新闻发布会。有记者问，陆委会近日就“一国两制”称，大陆不可能容许统一后台湾拥有言论和结社自由，也不可能让台湾维持正常的选举制度。台湾不会成为另外一个香港或澳门。请问对此有何评论？",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-30T02:54:35+00:00",
+        "published_display": "12月30日 09:54",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757092.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "b51a0e6757f0",
+        "title": "国家发改委：2027年第一批设备更新项目清单和消费品以旧换新资金已经下达",
+        "summary": "中新网12月30日电 据国家发展改革委微信公众号消息，为认真贯彻落实党中央和国务院关于实施“两新”政策的决策部署，推动政策有效衔接和平稳有序实施，近日，国家发展改革委会同有关部门，下达2027年第一批超长期特别国债支持设备更新项目清单，共安排约490亿元资金支持住宅老旧电梯、工业、交通运输、教育、医疗、检验检测等方面约2500个项目；下达2027年第一批400亿元超长期特别国债支持消费品以旧换新资金，支持地方抓紧启动实施2027年以旧换新政策，更好满足元旦、春节假期群众消费需求。",
+        "source": "中国新闻网·财经",
+        "published": "2026-12-30T02:51:31+00:00",
+        "published_display": "12月30日 09:51",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757090.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "47600df6671d",
+        "title": "大国外交2026｜多边主义",
+        "summary": "百年变局下，世界何去何从？中国理念一脉相承：以开放纾发展之困，以创新聚增长之势，以合作谋共享之福。大国之大，大在责任，重在担当。回望2026年，中国多边外交推动国际社会以治理之力因应时代之变，不断写下璀璨新篇。",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-30T02:43:41+00:00",
+        "published_display": "12月30日 09:43",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757057.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "1f0ab7e3c4a2",
+        "title": "拾光纪·2027年“是党和国家政治生活中的重要一年”",
+        "summary": "日前，习近平总书记在主持党外人士座谈会并发表重要讲话时强调，“明年是党和国家政治生活中的重要一年”。2027年，这些大事值得关注！",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-30T02:43:09+00:00",
+        "published_display": "12月30日 09:43",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757056.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "b56f91655595",
+        "title": "“世界动荡，中国不慌”，凭什么",
+        "summary": "即将过去的2026年，世界在变局中震荡。地缘冲突此起彼伏，能源价格剧烈波动，通胀压力反复拉扯，不少国家经济运行失序，全球增长动能总体偏弱。",
+        "source": "中国新闻网·财经",
+        "published": "2026-12-30T02:39:38+00:00",
+        "published_display": "12月30日 09:39",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757073.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "6b930ab933a9",
+        "title": "融聚同心 共向未来——2026年两岸交流合作与融合发展回眸",
+        "summary": "新华社北京12月29日电题：融聚同心 共向未来——2026年两岸交流合作与融合发展回眸",
+        "source": "中国新闻网·国内",
+        "published": "2026-12-30T02:38:06+00:00",
+        "published_display": "12月30日 09:38",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757050.shtml",
+        "category": "domestic",
+        "priority": 5
+      }
+    ],
+    "other": [
+      {
+        "id": "6580847e7d98",
+        "title": "Wildlife shelter to honour farmer",
+        "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
+        "source": "BBC Science",
+        "published": "2026-12-29T08:11:52+00:00",
+        "published_display": "12月29日 15:11",
+        "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "9d234352293f",
+        "title": "Best of 2026: Can red light masks really slow ageing? – podcast",
+        "summary": "Home red-light therapy devices have exploded in popularity as masks, body wraps and mittens promise to reduce wrinkles, redness and acne. But do the claims stack up, and what other benefits are scientists investigating? Ian Sample hears from his co-host, Madeleine Finlay, and the consultant dermatologist Dr Jonathan Kentley, who explains how the potential benefits of red light were discovered, how it is thought…",
+        "source": "The Guardian Science",
+        "published": "2026-12-29T05:00:39+00:00",
+        "published_display": "12月29日 12:00",
+        "url": "https://www.theguardian.com/science/audio/2026/dec/29/best-of-2026-can-red-light-masks-really-slow-ageing-podcast",
+        "category": "other",
+        "priority": 3
+      },
+      {
+        "id": "c51a9e4cc1bd",
+        "title": "'Fireball' meteor shower to end the year and start 2027",
+        "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+        "source": "BBC Science",
+        "published": "2026-12-28T14:16:14+00:00",
+        "published_display": "12月28日 21:16",
+        "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "a671312055e4",
+        "title": "Weight-loss drugs could slow ageing process, say scientists",
+        "summary": "Studies in animals show GLP-1s have effect on life expectancy independent of their ability to cut body mass Weight-loss drugs have revolutionised health, from type 2 diabetes to obesity and cardiovascular disease. Now researchers say they could influence a fundamental life process: ageing. Medications that mimic GLP-1 and other gut hormones in the body, including Mounjaro, Wegovy and Ozempic, are used in nearly…",
+        "source": "The Guardian Science",
+        "published": "2026-12-28T11:00:18+00:00",
+        "published_display": "12月28日 18:00",
+        "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+        "category": "other",
+        "priority": 3
+      },
+      {
+        "id": "c1affd856d14",
+        "title": "US northeast braces for another powerful winter storm",
+        "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+        "source": "BBC Science",
+        "published": "2026-12-27T22:04:40+00:00",
+        "published_display": "12月28日 05:04",
+        "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      }
+    ],
+    "curiosity": [
+      {
+        "id": "1e34b3b5778d",
+        "title": "一个比利时人与大熊猫的不解情缘",
+        "summary": "(我和中国的故事)",
+        "source": "中国新闻网·社会",
+        "published": "2026-12-30T02:38:00+00:00",
+        "published_display": "12月30日 09:38",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757064.shtml",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "48965055e121",
+        "title": "'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
+        "summary": "The unusual animal, which lives in China's Sichuan province, is the only white panda known to have survived to adulthood. Scientists aren't sure what caused the striking discoloration, although they suspect it's albinism",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-29T20:00:54+00:00",
+        "published_display": "12月30日 03:00",
+        "url": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "58a2658c9d7e",
+        "title": "Orcas blowing up sunfish and chimp 'civil war': The wildest animal videos of 2026",
+        "summary": "From an orca headbutting a sunfish so hard that it exploded to a wily coyote swimming to Alcatraz, animals proved again this year that nature is full of surprises. Here are 10 of the wildest animal videos Live Science covered in 2026 — and what made them so special. Tumbling snakes Some dwarf reed snakes ( Pseudorabdion ) perform a remarkable tumbling routine to escape predators in their native habitats across…",
+        "source": "Live Science",
+        "published": "2026-12-29T18:00:00+00:00",
+        "published_display": "12月30日 01:00",
+        "url": "https://www.livescience.com/animals/orcas-blowing-up-sunfish-and-chimp-civil-war-the-wildest-animal-videos-of-2026",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "cdf687cf643b",
+        "title": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them",
+        "summary": "The newly released Claude Conjectures catalog contains ideas about everything from sharks' sense of smell to unusual antibodies in hippos. But some researchers are wary of letting Anthropic steer scientific inquiry",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-29T16:38:44+00:00",
+        "published_display": "12月29日 23:38",
+        "url": "https://www.smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "febc46c1a4e5",
+        "title": "More Than 500 Oil-Covered Birds Have Been Rescued in California. A 1953 Shipwreck Near San Francisco Is to Blame",
+        "summary": "Recent storms and high tides have dislodged oil from the S.S. \"Jacob Luckenbach,\" a 468-foot steamship that sank 17 miles from the city after being struck by another ship amid dense fog",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-29T14:34:45+00:00",
+        "published_display": "12月29日 21:34",
+        "url": "https://www.smithsonianmag.com/smart-news/more-than-500-oil-covered-birds-have-been-rescued-in-california-a-1953-shipwreck-near-san-francisco-is-to-blame-180990112",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "46833f5b57a0",
+        "title": "Giant 'serrated' ice tongue protruding from Antarctica’s largest active volcano could soon be snapped in half",
+        "summary": "QUICK FACTS Where is it? Erebus Ice Tongue, Ross Island, Antarctica [ -77.70746681, 166.62915867 ] What's in the photo? A 7-mile-long ice tongue extending from a glacier into thick sea ice Which satellite took the photo?",
+        "source": "Live Science",
+        "published": "2026-12-29T08:00:00+00:00",
+        "published_display": "12月29日 15:00",
+        "url": "https://www.livescience.com/planet-earth/antarctica/giant-serrated-ice-tongue-protruding-from-antarcticas-largest-active-volcano-could-soon-be-snapped-in-half-earth-from-space",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "33de17762815",
+        "title": "Evolution keeps returning to a simple leaf shape — but it's not why you think",
+        "summary": "Plant evolution over the last 150 million has favored simple leaf shapes — but it's not necessarily because of natural selection, new research finds. Instead, plant species may acquire complex leaf shapes, the study suggests, then revert back to simpler structures over time because it's easier to make, a phenomenon known as developmental bias.In the research, published Nov. 24 in the journal eLife , researchers…",
+        "source": "Live Science",
+        "published": "2026-12-28T18:00:00+00:00",
+        "published_display": "12月29日 01:00",
+        "url": "https://www.livescience.com/planet-earth/plants/evolution-keeps-returning-to-a-simple-leaf-shape-but-its-not-why-you-think",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "3bda9f623eda",
+        "title": "These are some of the world's best wildlife photos from 2026",
+        "summary": "From reproductive behaviors captured on camera for the first time to surreal images that look like they belong in our favorite films, this year's winners of the Wildlife Photographer of the Year competition (hosted by the Natural History Museum in London) tell Live Science the stories behind the shots. Want to see more videos from Live Science? If you liked what you watched, there are plenty more Live Science…",
+        "source": "Live Science",
+        "published": "2026-12-28T15:00:00+00:00",
+        "published_display": "12月28日 22:00",
+        "url": "https://www.livescience.com/animals/these-are-some-of-the-worlds-best-wildlife-photos-from-2026",
+        "category": "curiosity",
+        "priority": 4
+      }
+    ]
+  },
+  "history": [
+    "2026-12-30",
+    "2026-12-29",
+    "2026-12-28",
+    "2026-12-27",
+    "2026-12-26",
+    "2026-12-25",
+    "2026-12-24"
+  ],
+  "source_failures": []
+}
