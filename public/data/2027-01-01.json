@@ -1,0 +1,580 @@
+{
+  "date": "2027-01-01",
+  "date_display": "2027年01月01日 · 星期五",
+  "updated": "2027-01-01T10:21:46.780774+07:00",
+  "updated_display": "10:21",
+  "sections": {
+    "international": [
+      {
+        "id": "f33bc3025718",
+        "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+        "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+        "source": "BBC News",
+        "published": "2027-01-01T02:52:11+00:00",
+        "published_display": "01月01日 09:52",
+        "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+        "category": "international",
+        "priority": 5
+      },
+      {
+        "id": "8dfcec0aec29",
+        "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+        "summary": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+        "source": "Al Jazeera",
+        "published": "2027-01-01T02:47:11+00:00",
+        "published_display": "01月01日 09:47",
+        "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "64abe42cc1cb",
+        "title": "California's Rose Parade postponed for first time ever over relentless storm",
+        "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+        "source": "BBC News",
+        "published": "2027-01-01T02:43:08+00:00",
+        "published_display": "01月01日 09:43",
+        "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+        "category": "international",
+        "priority": 5
+      },
+      {
+        "id": "51592bf72dd0",
+        "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+        "summary": "Hawthorn star, 31, died this week after speedboat capsized on the Murray River Warning: This article contains references to an Indigenous Australian who has died Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL player Jarman Impey in a boating incident on the Murray River after Christmas. The investigation will examine the circumstances leading up to his death, a police…",
+        "source": "The Guardian",
+        "published": "2027-01-01T02:26:31+00:00",
+        "published_display": "01月01日 09:26",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "7719453b97bd",
+        "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+        "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+        "source": "Al Jazeera",
+        "published": "2027-01-01T02:18:25+00:00",
+        "published_display": "01月01日 09:18",
+        "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "104e8d801408",
+        "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
+        "summary": "Adam Forde swore repeatedly at referee Ruben Woolcock Taipans go down 104-83 to New Zealand Breakers Cairns head coach Adam Forde has been stood down by the club and is facing a lengthy NBL ban after being charged over his expletive-laden tirade against a referee. Forde lost the plot in the dying stages of the Taipans’ shock 104-83 loss to the last-placed New Zealand Breakers on Thursday night, in a disturbing…",
+        "source": "The Guardian",
+        "published": "2027-01-01T02:11:14+00:00",
+        "published_display": "01月01日 09:11",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "e044c17659b4",
+        "title": "At least 60 dead after avalanche buries Kashmir village",
+        "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+        "source": "BBC News",
+        "published": "2027-01-01T01:43:18+00:00",
+        "published_display": "01月01日 08:43",
+        "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+        "category": "international",
+        "priority": 5
+      },
+      {
+        "id": "189cef34bf93",
+        "title": "Trump announces 15 percent tariff on copper imports to US",
+        "summary": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+        "source": "Al Jazeera",
+        "published": "2027-01-01T01:41:26+00:00",
+        "published_display": "01月01日 08:41",
+        "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "f3b31d0d0f1d",
+        "title": "Nigeria recalls UN ambassador over Cuba remarks",
+        "summary": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+        "source": "Al Jazeera",
+        "published": "2027-01-01T01:34:18+00:00",
+        "published_display": "01月01日 08:34",
+        "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+        "category": "international",
+        "priority": 4
+      },
+      {
+        "id": "0182f53980f8",
+        "title": "Potentially catastrophic new year storm bears down on California",
+        "summary": "Evacuation orders issued as forecasters warn of ‘life-threatening’ floods, heavy snow rain and even tornadoes Southern California is ringing in the new year while facing a potentially catastrophic rainstorm, with forecasters warning of “life-threatening” flooding risk from Los Angeles to San Diego . Heavy rain and snow was already falling across the state on Thursday afternoon, causing flash floods, a tornado ,…",
+        "source": "The Guardian",
+        "published": "2027-01-01T01:10:05+00:00",
+        "published_display": "01月01日 08:10",
+        "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+        "category": "international",
+        "priority": 4
+      }
+    ],
+    "finance": [
+      {
+        "id": "a8ba9b38e38f",
+        "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
+        "summary": "India’s economy is strong enough to withstand December’s jumbo interest-rate hike, Reserve Bank of India Governor Sanjay Malhotra said, downplaying concerns about a slowdown.",
+        "source": "Bloomberg",
+        "published": "2027-01-01T03:11:59+00:00",
+        "published_display": "01月01日 10:11",
+        "url": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "ca96f6e794b8",
+        "title": "Will I get the £100 energy payment and when will I receive it?",
+        "summary": "Here is what you need to know about the payment that millions will receive from January.",
+        "source": "BBC Business",
+        "published": "2027-01-01T01:36:19+00:00",
+        "published_display": "01月01日 08:36",
+        "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "72d697f95165",
+        "title": "Four things to consider as energy prices soar",
+        "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+        "source": "BBC Business",
+        "published": "2027-01-01T01:34:37+00:00",
+        "published_display": "01月01日 08:34",
+        "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "cf4c31b1a707",
+        "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
+        "summary": "A criminal court in Panama convicted former President Ricardo Martinelli of money laundering in a corruption case centered on a decade-old bribery scandal involving Brazilian construction company Odebrecht.",
+        "source": "Bloomberg",
+        "published": "2027-01-01T01:23:40+00:00",
+        "published_display": "01月01日 08:23",
+        "url": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "6bcf637391ba",
+        "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+        "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+        "source": "BBC Business",
+        "published": "2027-01-01T00:15:13+00:00",
+        "published_display": "01月01日 07:15",
+        "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "ade397af5f39",
+        "title": "Energy bills rise for millions as new price cap kicks in",
+        "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+        "source": "BBC Business",
+        "published": "2027-01-01T00:03:35+00:00",
+        "published_display": "01月01日 07:03",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "dc00a67b7826",
+        "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+        "summary": "The “bear market in diversification” continues to live up to its name.",
+        "source": "Bloomberg",
+        "published": "2026-12-31T21:44:04+00:00",
+        "published_display": "01月01日 04:44",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "430648ecaf2b",
+        "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
+        "summary": "The dollar extended its rally on the final day of the year to reach its highest level since March 2025, as a jump in oil prices fanned inflation concerns and cemented expectations for further Federal Reserve interest-rate increases.",
+        "source": "Bloomberg",
+        "published": "2026-12-31T18:54:30+00:00",
+        "published_display": "01月01日 01:54",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "c6feb21db07e",
+        "title": "S&P 500 Sinks to Key Options Level as Expiration Approaches",
+        "summary": "The drop in stocks Thursday took the S&P 500 down to a large options position that expires at the end of the session, potentially adding volatility to already-thin year-end trading.",
+        "source": "Bloomberg",
+        "published": "2026-12-31T15:57:01+00:00",
+        "published_display": "12月31日 22:57",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
+        "category": "finance",
+        "priority": 5
+      },
+      {
+        "id": "aab2185aaea2",
+        "title": "Stocks Close Out Year With Worst Final Trading Day Since 2015",
+        "summary": "US stocks closed out the year with their worst final trading day in more than a decade as investors assessed a fresh spate of inflation triggers, from soaring copper prices on new US tariffs to surging oil on a report of fresh military strikes on Iran. A spike in Treasury yields added to pressures.",
+        "source": "Bloomberg",
+        "published": "2026-12-31T12:44:18+00:00",
+        "published_display": "12月31日 19:44",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+        "category": "finance",
+        "priority": 5
+      }
+    ],
+    "technology": [
+      {
+        "id": "c57326451c25",
+        "title": "The government squeezes in one more startup stake before 2027",
+        "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+        "source": "TechCrunch",
+        "published": "2027-01-01T00:27:13+00:00",
+        "published_display": "01月01日 07:27",
+        "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "c0d9030908fd",
+        "title": "AI is coming up with math that even experts find strange",
+        "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "source": "TechCrunch",
+        "published": "2026-12-31T19:27:58+00:00",
+        "published_display": "01月01日 02:27",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "41d836294ae9",
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "source": "TechCrunch",
+        "published": "2026-12-31T18:30:00+00:00",
+        "published_display": "01月01日 01:30",
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "85aa34e0248c",
+        "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+        "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+        "source": "TechCrunch",
+        "published": "2026-12-31T18:13:23+00:00",
+        "published_display": "01月01日 01:13",
+        "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "8290fb73311c",
+        "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+        "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+        "source": "TechCrunch",
+        "published": "2026-12-31T16:10:00+00:00",
+        "published_display": "12月31日 23:10",
+        "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "db7e616f4e43",
+        "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+        "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+        "source": "TechCrunch",
+        "published": "2026-12-31T16:00:00+00:00",
+        "published_display": "12月31日 23:00",
+        "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are",
+        "category": "technology",
+        "priority": 3
+      },
+      {
+        "id": "171abd35feab",
+        "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+        "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+        "source": "Ars Technica",
+        "published": "2026-12-31T13:00:55+00:00",
+        "published_display": "12月31日 20:00",
+        "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "5af119e19b12",
+        "title": "The best cars Ars Technica drove in 2026",
+        "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+        "source": "Ars Technica",
+        "published": "2026-12-31T12:00:03+00:00",
+        "published_display": "12月31日 19:00",
+        "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "2405ae9b1c6f",
+        "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+        "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+        "source": "Ars Technica",
+        "published": "2026-12-30T21:07:58+00:00",
+        "published_display": "12月31日 04:07",
+        "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse",
+        "category": "technology",
+        "priority": 4
+      },
+      {
+        "id": "5c9ffc764b57",
+        "title": "The Trump Administration doesn't have a science policy; it has four",
+        "summary": "The administration's approach to science is even more confused than it needs to be.",
+        "source": "Ars Technica",
+        "published": "2026-12-30T20:12:33+00:00",
+        "published_display": "12月31日 03:12",
+        "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four",
+        "category": "technology",
+        "priority": 4
+      }
+    ],
+    "domestic": [
+      {
+        "id": "81648627c818",
+        "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
+        "summary": "新华社快讯：习近平向瑞士新任联邦主席卡西斯致贺电。",
+        "source": "中国新闻网·国内",
+        "published": "2027-01-01T02:48:04+00:00",
+        "published_display": "01月01日 09:48",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758364.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "5901b7adc64b",
+        "title": "这一年，中国的航天答卷",
+        "summary": "帧藏2026｜这一年，中国的航天答卷",
+        "source": "中国新闻网·国内",
+        "published": "2027-01-01T02:40:31+00:00",
+        "published_display": "01月01日 09:40",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758349.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "e751c7d22f03",
+        "title": "中国机遇清单",
+        "summary": "微视频丨中国机遇清单",
+        "source": "中国新闻网·财经",
+        "published": "2027-01-01T02:40:15+00:00",
+        "published_display": "01月01日 09:40",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758339.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "d6ef0cb78819",
+        "title": "祝福祖国！天安门广场举行新年首场升旗仪式",
+        "summary": "新岁启新程！伴随着新年第一缕阳光，鲜艳的五星红旗冉冉升起。2027年第一天，各地群众来到天安门广场，观看升国旗仪式，祝福祖国繁荣昌盛！",
+        "source": "中国新闻网·国内",
+        "published": "2027-01-01T02:39:45+00:00",
+        "published_display": "01月01日 09:39",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758331.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "fd915b7e576c",
+        "title": "外籍创业者逐梦海南自贸港",
+        "summary": "随着海南自由贸易港建设不断推进，制度型开放红利持续释放，国际化营商环境不断优化，这片热带岛屿成为吸引全球创业者的热土。来自不同国家的人扎根于此，书写属于自己的逐梦故事。",
+        "source": "中国新闻网·财经",
+        "published": "2027-01-01T02:39:27+00:00",
+        "published_display": "01月01日 09:39",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758323.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "94f24ee7f33b",
+        "title": "《厦门经济特区民营经济促进条例》施行 鼓励深化对台合作",
+        "summary": "中新社厦门1月1日电 (吴冠标)厦门2027年1月1日起施行《厦门经济特区民营经济促进条例》(以下简称“条例”)。条例鼓励民营经济组织与台湾地区高等院校、科研机构、企业在先进制造、精致农业、跨境电商、闽南文创等领域深化合作，并支持台湾地区科技人才在厦就业创业。",
+        "source": "中国新闻网·财经",
+        "published": "2027-01-01T02:37:33+00:00",
+        "published_display": "01月01日 09:37",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758362.shtml",
+        "category": "domestic",
+        "priority": 5
+      },
+      {
+        "id": "4784f7aa99d2",
+        "title": "2026年上海两大国际机场旅客吞吐量超过1.39亿人次",
+        "summary": "中新网上海1月1日电 (记者 殷立勤)2026年12月31日23时59分，随着MU6478航班降落在上海浦东国际机场，上海机场集团圆满完成2026年运输保障任务。根据快报统计数据，2026年上海浦东、虹桥两大国际机场全年进出港航班量达到85万架次，旅客吞吐量超过1.39亿人次，货邮吞吐量突破510万吨，三大生产运输指标再创历史新高。",
+        "source": "中国新闻网·财经",
+        "published": "2027-01-01T02:21:06+00:00",
+        "published_display": "01月01日 09:21",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758358.shtml",
+        "category": "domestic",
+        "priority": 5
+      }
+    ],
+    "other": [
+      {
+        "id": "afac9612d699",
+        "title": "BBC Inside Science",
+        "summary": "What does 2027 have in store for science?",
+        "source": "BBC Science",
+        "published": "2026-12-31T21:00:00+00:00",
+        "published_display": "01月01日 04:00",
+        "url": "https://www.bbc.co.uk/sounds/play/w3ct978t?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "3107503c5639",
+        "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+        "source": "BBC Science",
+        "published": "2026-12-31T17:53:40+00:00",
+        "published_display": "01月01日 00:53",
+        "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "118bb11811c8",
+        "title": "Wildcats breed in England for first time in a century",
+        "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+        "source": "BBC Science",
+        "published": "2026-12-31T16:30:59+00:00",
+        "published_display": "12月31日 23:30",
+        "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "c998674d292d",
+        "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+        "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+        "source": "BBC Science",
+        "published": "2026-12-31T12:34:04+00:00",
+        "published_display": "12月31日 19:34",
+        "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      },
+      {
+        "id": "310ce83ab8e2",
+        "title": "Yellow weather warning for icy surfaces across NI on NYE",
+        "summary": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
+        "source": "BBC Science",
+        "published": "2026-12-31T11:20:21+00:00",
+        "published_display": "12月31日 18:20",
+        "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss",
+        "category": "other",
+        "priority": 4
+      }
+    ],
+    "curiosity": [
+      {
+        "id": "fbbf217ed99e",
+        "title": "A 200-Year-Old Crucifix Painting Was Found Hidden Behind a Portrait of Spanish Conquistador Hernán Cortés",
+        "summary": "Conservators made the discovery while preparing for the reopening of the Gilcrease Museum in Tulsa, Oklahoma",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-31T15:40:01+00:00",
+        "published_display": "12月31日 22:40",
+        "url": "https://www.smithsonianmag.com/smart-news/a-200-year-old-crucifix-painting-was-found-hidden-behind-a-portrait-of-spanish-conquistador-hernan-cortes-180990123",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "0c5c05df3435",
+        "title": "Comfort Station One in St. Petersburg, Florida",
+        "summary": "When it comes to public amenities in support of boosting tourism, St. Petersburg doesn't always get it right (cough, green bench controversy, cough), but when it does, the results can be spectacular. Such is the case with Comfort Station One—the city's first public restroom, which has served its function since 1927 from the small, oddly shaped plot next to the St.",
+        "source": "Atlas Obscura",
+        "published": "2026-12-30T21:46:00+00:00",
+        "published_display": "12月31日 04:46",
+        "url": "https://www.atlasobscura.com/places/comfort-station-one",
+        "category": "curiosity",
+        "priority": 3
+      },
+      {
+        "id": "fb3e425d45d9",
+        "title": "In 1968, NASA's Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew",
+        "summary": "The crewed spacecraft was the first to carry humans around the moon, and on its way back to our planet, a camera affixed to it snapped a series of photos showing a flash of light over western China. The timing coincides with a nuclear weapons test conducted by the Chinese government",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-30T20:58:49+00:00",
+        "published_display": "12月31日 03:58",
+        "url": "https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "6821abe36a0f",
+        "title": "For the First Time, Visitors Can Explore the Centuries-Old Underground Tunnels Beneath Rome’s Capitoline Hill",
+        "summary": "After decades as a closed storage space for salvaged artifacts, the Grottoni del Campidoglio now welcomes small guided groups into seven subterranean chambers beneath Villa Caffarelli’s garden",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-30T19:45:10+00:00",
+        "published_display": "12月31日 02:45",
+        "url": "https://www.smithsonianmag.com/smart-news/for-the-first-time-visitors-can-explore-the-centuries-old-underground-tunnels-beneath-romes-capitoline-hill-revealing-ancient-temple-foundations-and-a-demolished-neighborhood-180990121",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "4a8aaf107418",
+        "title": "You Could One Day Light Up a Room by Wearing Wooden Jewelry That Glows Thanks to a Bioluminescent Fungus",
+        "summary": "When certain species of fungi break down decaying wood, a light-producing chemical reaction can occur, generating what's known as \"foxfire.\" Researchers figured out a way to recreate the ghostly green glow",
+        "source": "Smithsonian Smart News",
+        "published": "2026-12-30T16:58:30+00:00",
+        "published_display": "12月30日 23:58",
+        "url": "https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122",
+        "category": "curiosity",
+        "priority": 5
+      },
+      {
+        "id": "d2ae3991bd11",
+        "title": "10 Roman Empire discoveries from 2026 that prove we are still learning more about the ancient civilization",
+        "summary": "The Western Roman Empire fell more than 1,500 years ago, but we're still finding traces of its existence, from forts and mosaics to Roman DNA. The Roman Empire was so vast and long-lived that it's fairly common for amateurs to find buried remnants, while many artifacts are uncovered during archaeological excavations ahead of construction projects. The discovery of Roman burials enables scientists to test the…",
+        "source": "Live Science",
+        "published": "2026-12-30T12:00:00+00:00",
+        "published_display": "12月30日 19:00",
+        "url": "https://www.livescience.com/archaeology/romans/10-roman-empire-discoveries-from-2026-that-prove-we-are-still-learning-more-about-the-ancient-civilization",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "58a2658c9d7e",
+        "title": "Orcas blowing up sunfish and chimp 'civil war': The wildest animal videos of 2026",
+        "summary": "From an orca headbutting a sunfish so hard that it exploded to a wily coyote swimming to Alcatraz, animals proved again this year that nature is full of surprises. Here are 10 of the wildest animal videos Live Science covered in 2026 — and what made them so special. Tumbling snakes Some dwarf reed snakes ( Pseudorabdion ) perform a remarkable tumbling routine to escape predators in their native habitats across…",
+        "source": "Live Science",
+        "published": "2026-12-29T18:00:00+00:00",
+        "published_display": "12月30日 01:00",
+        "url": "https://www.livescience.com/animals/orcas-blowing-up-sunfish-and-chimp-civil-war-the-wildest-animal-videos-of-2026",
+        "category": "curiosity",
+        "priority": 4
+      },
+      {
+        "id": "46833f5b57a0",
+        "title": "Giant 'serrated' ice tongue protruding from Antarctica’s largest active volcano could soon be snapped in half",
+        "summary": "QUICK FACTS Where is it? Erebus Ice Tongue, Ross Island, Antarctica [ -77.70746681, 166.62915867 ] What's in the photo? A 7-mile-long ice tongue extending from a glacier into thick sea ice Which satellite took the photo?",
+        "source": "Live Science",
+        "published": "2026-12-29T08:00:00+00:00",
+        "published_display": "12月29日 15:00",
+        "url": "https://www.livescience.com/planet-earth/antarctica/giant-serrated-ice-tongue-protruding-from-antarcticas-largest-active-volcano-could-soon-be-snapped-in-half-earth-from-space",
+        "category": "curiosity",
+        "priority": 4
+      }
+    ]
+  },
+  "history": [
+    "2027-01-01",
+    "2026-12-31",
+    "2026-12-30",
+    "2026-12-29",
+    "2026-12-28",
+    "2026-12-27",
+    "2026-12-26"
+  ],
+  "source_failures": []
+}
